@@ -1,6 +1,6 @@
-# Solis Growth – agency website
+# Smart Solutions – agency website
 
-One-page bilingual (English / Ukrainian) marketing site, working name "Solis Growth". Plain HTML, CSS and a little JavaScript, no build step.
+One-page bilingual (English / Ukrainian) marketing site, agency name "Smart Solutions". Plain HTML, CSS and a little JavaScript, no build step.
 
 ## Files
 - `index.html` – the whole site (styles and script are inline)
@@ -13,7 +13,7 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` in this fol
 
 ## Before going live for clients
 - Replace `hello@example.com` in the "Book a call" button with your Google Calendar booking link (Google Meet) or real e-mail.
-- Replace the working name "Solis Growth" in `index.html` (title, logo, footer).
+- Replace the agency name "Smart Solutions" in `index.html` (title, logo, footer).
 - Replace the sample numbers in the pipeline card with real figures, or remove the card.
 
 ## Publish
