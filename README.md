@@ -18,3 +18,6 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` in this fol
 
 ## Publish
 GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
+
+## Structure
+Top menu: About us, Packages, Concept, Contact. Packages are grouped by market in tabs (Agro holdings – Ukraine, Real estate – UAE, Business – Europe); each tab shows the two packages (Marketing; Marketing + automation + CRM) written for that market.

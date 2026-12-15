@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Solis Growth – marketing, automation and CRM for B2B and real estate</title>
-<meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in Dubai and businesses in Europe. English and Ukrainian.">
-<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency landing page, working name Solis Growth. Two packages: marketing only, or marketing plus automation and CRM. Separate sections for agro holdings in Ukraine, Dubai real estate and European small businesses. Light warm-white and amber look, language switcher, call booking button.">
+<meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in the UAE and businesses in Europe. English and Ukrainian.">
+<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency website, working name Solis Growth. Top menu: About us, Packages, Concept, Contact. Packages are grouped by market with tabs: agro holdings in Ukraine, real estate in the UAE, businesses in Europe, each with a Marketing package and a Marketing plus automation and CRM package. Light warm-white and amber look, language switcher.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--bg:#FBF8F2;--surface:#FFFFFF;--ink:#14202E;--muted:#576577;--sun:#F2A33A;--sun-ink:#14202E;--line:#E8E0D2;--teal:#0B7F7A;--shadow:0 18px 50px rgba(20,32,46,.10);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -20,11 +20,11 @@ h3{font-size:1.25rem}
 p{margin:0 0 1em;max-width:62ch}
 .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
 section{padding:80px 0}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
 .logo{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:22px}
-.nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
-.nav a:hover{color:var(--ink)}
+.nav{display:flex;gap:26px}
+.nav a{color:var(--muted);text-decoration:none;font-size:.97rem;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--ink);border-color:var(--sun)}
 .hr{display:flex;align-items:center;gap:12px}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .lang button{font:inherit;font-size:.85rem;background:transparent;color:var(--muted);border:0;padding:7px 12px;cursor:pointer}
@@ -34,7 +34,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;pa
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn.alt:hover{background:var(--ink);color:var(--bg);box-shadow:none}
 .btn.sm{padding:8px 18px;font-size:.92rem}
-a:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .hero{position:relative;overflow:hidden;padding:48px 0 96px}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 30% 30%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 30% 30%,#000 15%,transparent 72%);opacity:.8}
 .sun{position:absolute;right:-110px;top:-70px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFE3A8,var(--sun) 62%);opacity:.55;filter:blur(2px);animation:float 9s ease-in-out infinite}
@@ -57,26 +57,35 @@ a:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid 
 .js .dash.in .bar i{width:var(--w)}
 .dash-foot{color:var(--muted);margin-top:16px;font-size:.8rem}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.seg2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-@media (max-width:860px){.nav{display:none}}
-@media (max-width:760px){.hero .wrap,.grid2,.seg2{grid-template-columns:1fr}.seg2{gap:20px}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
-.pkg{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow);transition:transform .3s ease,border-color .3s ease;display:flex;flex-direction:column}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{display:block;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--sun);border-radius:14px;padding:20px 22px;color:inherit;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card p{color:var(--muted);font-size:.97rem;margin:0}
+.card small{display:block;color:var(--teal);margin-bottom:6px;font-size:.85rem}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.tabs button{font:inherit;text-align:left;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:10px 18px;cursor:pointer;transition:border-color .2s ease,background .2s ease}
+.tabs button small{display:block;color:var(--muted);font-size:.82rem}
+.tabs button:hover{border-color:var(--sun)}
+.tabs button[aria-selected="true"]{border-color:var(--sun);background:var(--sun);color:var(--sun-ink)}
+.tabs button[aria-selected="true"] small{color:var(--sun-ink)}
+.js .panel:not(.on){display:none}
+.panel.on{animation:fadeUp .5s cubic-bezier(.2,.7,.2,1) both}
+.pi{color:var(--muted)}
+.pkg{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);transition:transform .3s ease,border-color .3s ease;display:flex;flex-direction:column}
 .pkg:hover{transform:translateY(-4px);border-color:var(--sun)}
 .pkg.main{border-color:var(--sun)}
 .pkg ul{padding-left:1.1em;margin:0 0 1.4em}
 .pkg li{margin-bottom:.4em}
 .pkg .for{color:var(--muted);font-size:.95rem}
 .pkg .btn{margin-top:auto;align-self:flex-start}
-.chk{list-style:none;padding:0;margin:0;display:grid;gap:14px}
-.chk li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:14px 18px}
 .steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-@media (max-width:760px){.steps{grid-template-columns:1fr}}
 .steps li{counter-increment:s}
 .steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--sun-ink);font-weight:700;margin-bottom:12px}
 .steps p{color:var(--muted);font-size:.97rem}
 .band{background:var(--surface);border-top:1px solid var(--line)}
-.band .chk li{background:var(--bg)}
 footer{padding:36px 0;color:var(--muted);font-size:.92rem}
+@media (max-width:860px){.nav{order:3;width:100%;overflow-x:auto;gap:22px;padding-bottom:4px}}
+@media (max-width:760px){.hero .wrap,.grid2,.grid3,.steps{grid-template-columns:1fr}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
@@ -87,10 +96,10 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   <header>
     <a class="logo" href="#top">Solis Growth</a>
     <nav class="nav" aria-label="Sections">
+      <a href="#about" data-uk="Про нас">About us</a>
       <a href="#packages" data-uk="Пакети">Packages</a>
-      <a href="#agro" data-uk="Агро">Agro</a>
-      <a href="#dubai" data-uk="Дубай">Dubai</a>
-      <a href="#europe" data-uk="Європа">Europe</a>
+      <a href="#concept" data-uk="Концепція">Concept</a>
+      <a href="#book" data-uk="Контакти">Contact</a>
     </nav>
     <div class="hr">
       <div class="lang" role="group" aria-label="Language">
@@ -125,87 +134,118 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   </div>
 </section>
 
+<section class="band" id="about">
+  <div class="wrap">
+    <h2 class="rv" data-uk="Про нас">About us</h2>
+    <p class="rv" data-uk="Solis Growth – маркетингова агенція для B2B і компаній з нерухомості в Україні, ОАЕ та Європі. Ми поєднуємо маркетинг із системами, що стоять за ним, – CRM і автоматизацією, – щоб ліди, які ми приводимо, справді опрацьовувалися.">Solis Growth is a marketing agency for B2B and real estate companies in Ukraine, the UAE and Europe. We combine marketing with the systems behind it, a CRM and automation, so the leads we bring are actually handled.</p>
+    <div class="grid3">
+      <a class="card rv" href="#packages" data-tab="agro"><small data-uk="Україна">Ukraine</small><h3 data-uk="Агрохолдинги">Agro holdings</h3><p data-uk="Експортний B2B-маркетинг і системи продажів.">Export-focused B2B marketing and sales systems.</p></a>
+      <a class="card rv" href="#packages" data-tab="uae" style="--d:.1s"><small data-uk="ОАЕ">UAE</small><h3 data-uk="Нерухомість">Real estate</h3><p data-uk="Соцмережі, реклама та обробка лідів для брокерів і забудовників.">Social media, ads and lead handling for brokers and developers.</p></a>
+      <a class="card rv" href="#packages" data-tab="eu" style="--d:.2s"><small data-uk="Європа">Europe</small><h3 data-uk="Бізнес">Business</h3><p data-uk="Просування та простий процес роботи з лідами для компаній, що ростуть.">Promotion and a simple lead process for growing companies.</p></a>
+    </div>
+  </div>
+</section>
+
 <section id="packages">
   <div class="wrap">
-    <h2 class="rv" data-uk="Два способи працювати з нами">Two ways to work with us</h2>
-    <p class="rv" data-uk="Почніть із маркетингу або налагодьте весь шлях від першого кліку до підписаної угоди.">Start with marketing, or fix the whole path from first click to signed deal.</p>
-    <div class="grid2">
-      <div class="pkg rv">
-        <h3 data-uk="Маркетинг">Marketing</h3>
-        <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
-        <ul>
-          <li data-uk="Позиціонування та меседжі">Positioning and messaging</li>
-          <li data-uk="Сайт і контент">Website and content</li>
-          <li data-uk="LinkedIn і соціальні мережі">LinkedIn and social media</li>
-          <li data-uk="Платна реклама в Meta, Google і LinkedIn">Paid ads on Meta, Google and LinkedIn</li>
-          <li data-uk="Щомісячний звіт з лідами та вартістю ліда">Monthly report with leads and cost per lead</li>
-        </ul>
-        <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
+    <h2 class="rv" data-uk="Пакети">Packages</h2>
+    <p class="rv" data-uk="Оберіть свій ринок. У кожного два варіанти: тільки маркетинг або маркетинг разом з автоматизацією та CRM.">Choose your market. Each has two options: marketing only, or marketing together with automation and CRM.</p>
+    <div class="tabs" role="tablist" aria-label="Markets">
+      <button type="button" role="tab" data-tab="agro" aria-selected="true" aria-controls="p-agro"><span data-uk="Агрохолдинги">Agro holdings</span><small data-uk="Україна">Ukraine</small></button>
+      <button type="button" role="tab" data-tab="uae" aria-selected="false" aria-controls="p-uae" tabindex="-1"><span data-uk="Нерухомість">Real estate</span><small data-uk="ОАЕ">UAE</small></button>
+      <button type="button" role="tab" data-tab="eu" aria-selected="false" aria-controls="p-eu" tabindex="-1"><span data-uk="Бізнес">Business</span><small data-uk="Європа">Europe</small></button>
+    </div>
+
+    <div class="panel on" id="p-agro" role="tabpanel">
+      <p class="pi" data-uk="Для агрохолдингів і виробників, які продають імпортерам, трейдерам і дистриб’юторам за кордоном.">For agro holdings and producers selling to importers, traders and distributors abroad.</p>
+      <div class="grid2">
+        <div class="pkg">
+          <h3 data-uk="Маркетинг">Marketing</h3>
+          <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
+          <ul>
+            <li data-uk="Експортне позиціонування та каталог продукції для іноземних покупців">Export positioning and a product catalogue for foreign buyers</li>
+            <li data-uk="Сайт англійською та українською">Website in English and Ukrainian</li>
+            <li data-uk="Комунікація в LinkedIn з імпортерами, трейдерами та дистриб’юторами">LinkedIn outreach to importers, traders and distributors</li>
+            <li data-uk="B2B-реклама в Google і LinkedIn, щомісячний звіт">B2B ads on Google and LinkedIn, monthly report</li>
+          </ul>
+          <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
+        </div>
+        <div class="pkg main">
+          <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
+          <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
+          <ul>
+            <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
+            <li data-uk="CRM для запитів цін, тендерів і контрактів">CRM for price requests, tenders and contracts</li>
+            <li data-uk="Автоматична обробка вхідних запитів і шаблони комерційних пропозицій">Automatic handling of inbound requests and quote templates</li>
+            <li data-uk="Нагадування для довгих B2B-угод; зв’язок з обліковою системою або ERP">Reminders for long B2B deals; link to your accounting system or ERP</li>
+          </ul>
+          <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
+        </div>
       </div>
-      <div class="pkg main rv" style="--d:.12s">
-        <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
-        <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
-        <ul>
-          <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
-          <li data-uk="CRM, налаштована під ваш процес продажів">CRM set up around your sales process</li>
-          <li data-uk="Автоматичний збір і сортування лідів, нагадування">Automatic lead capture, sorting and reminders</li>
-          <li data-uk="Автоматизація комерційних пропозицій, follow-up і звітності">Automated quotes, follow-ups and reporting</li>
-          <li data-uk="Інтеграції з інструментами, якими ви вже користуєтеся">Integrations with the tools you already use</li>
-        </ul>
-        <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
+    </div>
+
+    <div class="panel" id="p-uae" role="tabpanel">
+      <p class="pi" data-uk="Для брокерів, рієлторів і забудовників, які продають нерухомість в ОАЕ.">For brokers, realtors and developers selling property in the UAE.</p>
+      <div class="grid2">
+        <div class="pkg">
+          <h3 data-uk="Маркетинг">Marketing</h3>
+          <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
+          <ul>
+            <li data-uk="Контент-план і сценарії для Instagram та коротких відео">Content plan and scripts for Instagram and short video</li>
+            <li data-uk="Meta Ads і Google Ads для покупців та інвесторів">Meta Ads and Google Ads for buyers and investors</li>
+            <li data-uk="Лендінги та форми заявок для проєктів і об’єктів">Landing pages and lead forms for projects and listings</li>
+            <li data-uk="Реклама з урахуванням правил реклами нерухомості в Дубаї">Ads prepared with Dubai property advertising rules in mind</li>
+          </ul>
+          <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
+        </div>
+        <div class="pkg main">
+          <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
+          <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
+          <ul>
+            <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
+            <li data-uk="Ліди з Meta-форм, сайту та WhatsApp в одній CRM">Leads from Meta forms, website and WhatsApp in one CRM</li>
+            <li data-uk="Автоматична кваліфікація за бюджетом і типом нерухомості">Automatic qualification by budget and property type</li>
+            <li data-uk="Запис на перегляди та нагадування для клієнтів і агентів">Viewing booking and reminders for clients and agents</li>
+          </ul>
+          <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-eu" role="tabpanel">
+      <p class="pi" data-uk="Для малого й середнього бізнесу в Європі, який хоче стабільного зростання.">For small and mid-sized companies in Europe that want steady growth.</p>
+      <div class="grid2">
+        <div class="pkg">
+          <h3 data-uk="Маркетинг">Marketing</h3>
+          <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
+          <ul>
+            <li data-uk="Чітке позиціонування та швидкий сучасний сайт">Clear positioning and a fast, modern website</li>
+            <li data-uk="Локальний пошук (SEO) і профіль Google Business">Local search (SEO) and a Google Business profile</li>
+            <li data-uk="Реклама в Google, Meta і LinkedIn із планом місячного бюджету">Google, Meta and LinkedIn ads with a monthly budget plan</li>
+            <li data-uk="Форми та cookie-згода з урахуванням GDPR">GDPR-ready forms and cookie consent</li>
+          </ul>
+          <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
+        </div>
+        <div class="pkg main">
+          <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
+          <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
+          <ul>
+            <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
+            <li data-uk="Форми та листи, підключені до простої CRM">Forms and e-mails connected to a simple CRM</li>
+            <li data-uk="Автоматичні follow-up і нагадування для команди">Automatic follow-ups and reminders for your team</li>
+            <li data-uk="Щомісячний звіт від першого кліку до закритої угоди">Monthly report from first click to closed deal</li>
+          </ul>
+          <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band" id="agro">
-  <div class="wrap seg2">
-    <div class="rv">
-      <h2 data-uk="Агрохолдинги в Україні">Agro holdings in Ukraine</h2>
-      <p data-uk="Виходьте на покупців і партнерів за кордоном, чітко презентуйте продукцію та ведіть B2B-продажі від першої заявки до контракту.">Reach buyers and partners abroad, present your products clearly, and keep B2B sales organised from first enquiry to contract.</p>
-      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
-    </div>
-    <ul class="chk rv" style="--d:.1s">
-      <li data-uk="Зрозумілий сайт англійською та українською для експортних покупців">A clear English and Ukrainian website for export buyers</li>
-      <li data-uk="Комунікація в LinkedIn з імпортерами, трейдерами та дистриб’юторами">LinkedIn outreach to importers, traders and distributors</li>
-      <li data-uk="CRM для тендерів, запитів цін і контрактів">CRM for tenders, price requests and contracts</li>
-    </ul>
-  </div>
-</section>
-
-<section id="dubai">
-  <div class="wrap seg2">
-    <div class="rv">
-      <h2 data-uk="Нерухомість у Дубаї">Real estate in Dubai</h2>
-      <p data-uk="Ми ведемо соціальні мережі та рекламу для брокерів, рієлторів і забудовників, щоб ваші об’єкти бачили покупці, а перегляди бронювалися.">We run social media and ads for brokers, realtors and developers, so your listings reach buyers and viewings get booked.</p>
-      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
-    </div>
-    <ul class="chk rv" style="--d:.1s">
-      <li data-uk="Контент-план і сценарії для Instagram та коротких відео">Content plan and scripts for Instagram and short video</li>
-      <li data-uk="Meta Ads і Google Ads для покупців та інвесторів">Meta Ads and Google Ads for buyers and investors</li>
-      <li data-uk="Обробка лідів і нагадування про перегляди в CRM">Lead handling and viewing reminders in a CRM</li>
-    </ul>
-  </div>
-</section>
-
-<section class="band" id="europe">
-  <div class="wrap seg2">
-    <div class="rv">
-      <h2 data-uk="Бізнес у Європі">Businesses in Europe</h2>
-      <p data-uk="Зрозумілий сайт, стабільна реклама та простий процес роботи з лідами для малого й середнього бізнесу, який хоче рости.">A clear site, steady advertising and a simple lead process for small and mid-sized companies that want to grow.</p>
-      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
-    </div>
-    <ul class="chk rv" style="--d:.1s">
-      <li data-uk="Сайт і присутність у локальному пошуку">Website and local search presence</li>
-      <li data-uk="Реклама в Google і Meta з планом місячного бюджету">Google and Meta ads with a monthly budget plan</li>
-      <li data-uk="Проста автоматизація: форми, листи, follow-up">Simple automation: forms, e-mails, follow-ups</li>
-    </ul>
-  </div>
-</section>
-
-<section id="how">
+<section class="band" id="concept">
   <div class="wrap">
-    <h2 class="rv" data-uk="Як ми працюємо">How we work</h2>
+    <h2 class="rv" data-uk="Наша концепція">Our concept</h2>
+    <p class="rv" data-uk="Лід вартий чогось лише тоді, коли на нього відповідають. Тому ми працюємо з обох боків: приводимо заявки та, якщо ви обрали цей пакет, будуємо CRM і автоматизацію, що їх опрацьовують.">A lead is only worth something if someone answers it. So we work on both sides: we bring in the enquiries and, if you choose it, build the CRM and automation that handles them.</p>
     <ol class="steps">
       <li class="rv"><h3 data-uk="Вступний дзвінок">Intro call</h3><p data-uk="Ми з’ясовуємо, що ви продаєте, кому і яких цілей хочете досягти.">We learn about your product, customers and goals.</p></li>
       <li class="rv" style="--d:.1s"><h3 data-uk="План">Plan</h3><p data-uk="Ви отримуєте короткий письмовий план із каналами, бюджетом і очікуваними результатами.">You get a short written plan with channels, budget and expected results.</p></li>
@@ -215,7 +255,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   </div>
 </section>
 
-<section class="band" id="book">
+<section id="book">
   <div class="wrap">
     <h2 class="rv" data-uk="Запишіться на безкоштовний дзвінок">Book a free call</h2>
     <p class="rv" data-uk="Розкажіть, що ви продаєте і де. Ми покажемо, з чого б почали.">Tell us what you sell and where. We will show you what we would do first.</p>
@@ -226,7 +266,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 </main>
 
 <footer>
-  <div class="wrap" data-uk="Solis Growth · робоча назва · Дубай, Україна, Європа">Solis Growth · working name · Dubai, Ukraine, Europe</div>
+  <div class="wrap" data-uk="Solis Growth · робоча назва · Україна, ОАЕ, Європа">Solis Growth · working name · Ukraine, UAE, Europe</div>
 </footer>
 
 <script>
@@ -245,6 +285,21 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
   var start=saved||((navigator.language||'').toLowerCase().indexOf('uk')===0?'uk':'en');
   if(start==='uk')setLang('uk');
+})();
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),panels=document.querySelectorAll('.panel');
+  function show(id,focus){
+    tabs.forEach(function(t){var on=t.getAttribute('data-tab')===id;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
+    panels.forEach(function(p){p.classList.toggle('on',p.id==='p-'+id)});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.getAttribute('data-tab'))});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(d){e.preventDefault();show(tabs[(i+d+tabs.length)%tabs.length].getAttribute('data-tab'),true)}
+    });
+  });
+  document.querySelectorAll('a[data-tab]').forEach(function(a){a.addEventListener('click',function(){show(a.getAttribute('data-tab'))})});
 })();
 (function(){
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
