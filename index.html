@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Smart Solutions – marketing, automation and CRM for B2B and real estate</title>
 <meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in the UAE and businesses in Europe. English and Ukrainian.">
-<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency website for Smart Solutions. Top menu: About us, Packages, Concept, Contact. Packages are grouped by market with tabs: agro holdings in Ukraine, real estate in the UAE, businesses in Europe, each with a Marketing package and a Marketing plus automation and CRM package. Light warm-white and amber look, language switcher.">
+<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency website for Smart Solutions. Top menu: About us, Packages, Concept, Contact. Packages are grouped by market with tabs: agro holdings in Ukraine, real estate in the UAE, businesses in Europe, each with a Marketing package and a Marketing plus automation and CRM package. The agro tab also shows a nine-stage season cycle graphic (planning to next-season preparation, with carryover stock). Light warm-white and amber look, language switcher.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--bg:#FBF8F2;--surface:#FFFFFF;--ink:#14202E;--muted:#576577;--sun:#F2A33A;--sun-ink:#14202E;--line:#E8E0D2;--teal:#0B7F7A;--shadow:0 18px 50px rgba(20,32,46,.10);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -86,10 +86,28 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--
 .q p{margin:0;font-size:1.02rem}
 .q cite{font-style:normal;color:var(--muted);font-size:.9rem;margin-top:auto}
 .tag{align-self:flex-start;font-size:.75rem;background:var(--line);color:var(--muted);border-radius:999px;padding:2px 10px}
+.cycle{margin-top:52px}
+.cycle h3{font-size:1.5rem}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:22px 0 18px}
+.phase{--c:var(--teal);--t:#fff;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;position:relative}
+.phase.p2{--c:var(--sun);--t:var(--sun-ink)}
+.phase.p3{--c:var(--ink);--t:var(--bg)}
+.phase:not(:last-child)::after{content:"\2192";position:absolute;right:-17px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--sun);color:var(--sun-ink);display:flex;align-items:center;justify-content:center;font-size:.9rem;z-index:1}
+.ph{font-weight:700;border-bottom:3px solid var(--c);padding-bottom:8px;margin-bottom:4px}
+.st{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:12px;transition:background .2s ease}
+.st:hover{background:var(--bg)}
+.st b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);color:var(--t);display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.st strong{display:block;line-height:1.25}
+.st span{display:block;color:var(--muted);font-size:.9rem;margin-top:2px}
+.loop{display:flex;gap:14px;align-items:center;background:var(--surface);border:2px dashed var(--sun);border-radius:16px;padding:14px 18px}
+.loop i{font-style:normal;font-size:1.8rem;color:var(--teal);line-height:1}
+.loop strong{display:block}
+.loop span{color:var(--muted);font-size:.92rem}
+.note{color:var(--muted);margin:14px 0 0}
 .band{background:var(--surface);border-top:1px solid var(--line)}
 footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 @media (max-width:860px){.nav{order:3;width:100%;overflow-x:auto;gap:22px;padding-bottom:4px}}
-@media (max-width:760px){.hero .wrap,.grid2,.grid3,.steps{grid-template-columns:1fr}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
+@media (max-width:760px){.hero .wrap,.grid2,.grid3,.steps,.phases{grid-template-columns:1fr}.phase:not(:last-child)::after{display:none}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
@@ -144,7 +162,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     <h2 class="rv" data-uk="Про нас">About us</h2>
     <p class="rv" data-uk="Smart Solutions – маркетингова агенція для B2B і компаній з нерухомості в Україні, ОАЕ та Європі. Ми поєднуємо маркетинг із системами, що стоять за ним, – CRM і автоматизацією, – щоб ліди, які ми приводимо, справді опрацьовувалися.">Smart Solutions is a marketing agency for B2B and real estate companies in Ukraine, the UAE and Europe. We combine marketing with the systems behind it, a CRM and automation, so the leads we bring are actually handled.</p>
     <div class="grid3">
-      <a class="card rv" href="#packages" data-tab="agro"><small data-uk="Україна">Ukraine</small><h3 data-uk="Агрохолдинги">Agro holdings</h3><p data-uk="Експортний B2B-маркетинг і системи продажів.">Export-focused B2B marketing and sales systems.</p></a>
+      <a class="card rv" href="#packages" data-tab="agro"><small data-uk="Україна">Ukraine</small><h3 data-uk="Агрохолдинги">Agro holdings</h3><p data-uk="Маркетинг для продажу врожаю та єдина система для всього сезону.">Marketing to sell the harvest and one system for the whole season.</p></a>
       <a class="card rv" href="#packages" data-tab="uae" style="--d:.1s"><small data-uk="ОАЕ">UAE</small><h3 data-uk="Нерухомість">Real estate</h3><p data-uk="Соцмережі, реклама та обробка лідів для брокерів і забудовників.">Social media, ads and lead handling for brokers and developers.</p></a>
       <a class="card rv" href="#packages" data-tab="eu" style="--d:.2s"><small data-uk="Європа">Europe</small><h3 data-uk="Бізнес">Business</h3><p data-uk="Просування та простий процес роботи з лідами для компаній, що ростуть.">Promotion and a simple lead process for growing companies.</p></a>
     </div>
@@ -162,30 +180,58 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     </div>
 
     <div class="panel on" id="p-agro" role="tabpanel">
-      <p class="pi" data-uk="Для агрохолдингів і виробників, які продають імпортерам, трейдерам і дистриб’юторам за кордоном.">For agro holdings and producers selling to importers, traders and distributors abroad.</p>
+      <p class="pi" data-uk="Для агрохолдингів і виробників: ведіть сезон в одній системі та продавайте врожай покупцям в Україні й за кордоном.">For agro holdings and producers: run the season in one system and sell the harvest to buyers in Ukraine and abroad.</p>
       <div class="grid2">
         <div class="pkg">
           <h3 data-uk="Маркетинг">Marketing</h3>
           <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
           <ul>
-            <li data-uk="Експортне позиціонування та каталог продукції для іноземних покупців">Export positioning and a product catalogue for foreign buyers</li>
-            <li data-uk="Сайт англійською та українською">Website in English and Ukrainian</li>
-            <li data-uk="Комунікація в LinkedIn з імпортерами, трейдерами та дистриб’юторами">LinkedIn outreach to importers, traders and distributors</li>
-            <li data-uk="B2B-реклама в Google і LinkedIn, щомісячний звіт">B2B ads on Google and LinkedIn, monthly report</li>
+            <li data-uk="Експортне позиціонування та пропозиції під кожну культуру й обсяг, зокрема перехідні залишки">Export positioning and offers for each crop and volume, including carryover stock</li>
+            <li data-uk="Сайт і каталог продукції англійською та українською">Website and product catalogue in English and Ukrainian</li>
+            <li data-uk="LinkedIn і B2B-реклама для трейдерів, переробників, імпортерів і дистриб’юторів">LinkedIn and B2B ads aimed at traders, processors, importers and distributors</li>
+            <li data-uk="Щомісячний звіт: запити, покупці, вартість ліда">Monthly report: enquiries, buyers, cost per lead</li>
           </ul>
           <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
         </div>
         <div class="pkg main">
           <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
-          <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
+          <p class="for" data-uk="Для компаній, які ведуть сезон у таблицях, месенджерах і кількох окремих програмах.">For companies that run the season in spreadsheets, chats and several separate programs.</p>
           <ul>
             <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
-            <li data-uk="CRM для запитів цін, тендерів і контрактів">CRM for price requests, tenders and contracts</li>
-            <li data-uk="Автоматична обробка вхідних запитів і шаблони комерційних пропозицій">Automatic handling of inbound requests and quote templates</li>
-            <li data-uk="Нагадування для довгих B2B-угод; зв’язок з обліковою системою або ERP">Reminders for long B2B deals; link to your accounting system or ERP</li>
+            <li data-uk="Єдина система на весь сезон: план, бюджет, поля, культури">One system for the whole season: plan, budget, fields, crops</li>
+            <li data-uk="Закупівлі, техніка та пальне порівнюються з планом">Purchasing, machinery and fuel tracked against the plan</li>
+            <li data-uk="Урожайність, збирання та залишки на складі, зокрема перехідні">Yield, harvest and warehouse balances, including carryover stock</li>
+            <li data-uk="Продажі, логістика та фінансовий результат по культурах і полях; зв’язок з обліковою системою або ERP">Sales, logistics and financial result by crop and field; link to your accounting system or ERP</li>
           </ul>
           <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
         </div>
+      </div>
+
+      <div class="cycle">
+        <h3 data-uk="Ваш сезон в одній системі">Your season in one system</h3>
+        <p class="pi" data-uk="Агросезон – це цикл. Система супроводжує його від планування до фінансового результату й залишає непродані залишки в плані наступного сезону.">The agro season is a cycle. The system follows it from planning to the financial result and keeps unsold stock in next season's plan.</p>
+        <div class="phases">
+          <div class="phase">
+            <div class="ph" data-uk="Підготовка">Preparation</div>
+        <div class="st"><b>1</b><div><strong data-uk="Планування сезону">Season planning</strong><span data-uk="Культури, гібриди, поля, бюджет і терміни.">Crops, hybrids, fields, budget and timing.</span></div></div>
+        <div class="st"><b>2</b><div><strong data-uk="Закупівля ресурсів">Purchasing</strong><span data-uk="Насіння, добрива, засоби захисту рослин, пальне.">Seeds, fertilisers, crop protection, fuel.</span></div></div>
+        <div class="st"><b>3</b><div><strong data-uk="Підготовка ґрунту">Soil preparation</strong><span data-uk="Оранка, культивація, внесення добрив, аналіз ґрунту.">Ploughing, cultivation, fertilising, soil analysis.</span></div></div>
+          </div>
+          <div class="phase p2">
+            <div class="ph" data-uk="Польовий сезон">Field season</div>
+        <div class="st"><b>4</b><div><strong data-uk="Посівна">Sowing</strong><span data-uk="Контроль посіву, витрат насіння, добрив, техніки та пального.">Control of sowing, seed, fertiliser, machinery and fuel use.</span></div></div>
+        <div class="st"><b>5</b><div><strong data-uk="Вегетація й догляд">Growing and care</strong><span data-uk="Моніторинг посівів, обробка макро- та мікроелементами, захист рослин.">Crop monitoring, macro- and micronutrients, plant protection.</span></div></div>
+        <div class="st"><b>6</b><div><strong data-uk="Моніторинг врожайності">Yield monitoring</strong><span data-uk="Погода, стан посівів, супутникові знімки, проблемні ділянки.">Weather, crop condition, satellite images, problem areas.</span></div></div>
+          </div>
+          <div class="phase p3">
+            <div class="ph" data-uk="Урожай і продаж">Harvest and sales</div>
+        <div class="st"><b>7</b><div><strong data-uk="Збиральна кампанія">Harvest campaign</strong><span data-uk="Планування збирання, контроль техніки й пального, обсяг зібраного врожаю.">Harvest planning, machinery and fuel control, harvested volume.</span></div></div>
+        <div class="st"><b>8</b><div><strong data-uk="Зберігання та реалізація">Storage and sales</strong><span data-uk="Приймання на склад, облік залишків, оптові продажі, логістика, фінансовий результат.">Warehouse intake, stock records, wholesale, logistics, financial result.</span></div></div>
+        <div class="st"><b>9</b><div><strong data-uk="Підготовка до наступного сезону">Next-season preparation</strong><span data-uk="Аналіз врожайності, стану ґрунту, витрат і результатів попереднього сезону.">Analysis of yield, soil, costs and last season's results.</span></div></div>
+          </div>
+        </div>
+        <div class="loop"><i aria-hidden="true">&#8635;</i><div><strong data-uk="Перехідні залишки">Carryover stock</strong><span data-uk="Непродана частина врожаю не губиться: вона переходить в облік і план продажів наступного сезону.">Whatever is not sold does not get lost: it moves into the next season's stock records and sales plan.</span></div></div>
+        <p class="note" data-uk="Автоматизація та CRM охоплюють усі дев’ять етапів. Маркетинг працює на етапі реалізації: шукає покупців для врожаю та перехідних залишків.">Automation and CRM cover all nine stages. Marketing works on the sales stage: finding buyers for the harvest and for carryover stock.</p>
       </div>
     </div>
 

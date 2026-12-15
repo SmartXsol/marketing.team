@@ -21,3 +21,5 @@ GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Structure
 Top menu: About us, Packages, Concept, Contact. Packages are grouped by market in tabs (Agro holdings – Ukraine, Real estate – UAE, Business – Europe); each tab shows the two packages (Marketing; Marketing + automation + CRM) written for that market.
+
+The Agro tab also contains a nine-stage season cycle graphic (planning, purchasing, soil, sowing, growing, yield monitoring, harvest, storage and sales, next-season preparation) plus carryover stock. Stage texts are `data-uk` / English pairs inside `.cycle`.
