@@ -1,19 +1,20 @@
 # Solis Growth – agency website
 
-One-page marketing site (working name "Solis Growth"). Plain HTML, CSS and a little JavaScript, no build step.
+One-page bilingual (English / Ukrainian) marketing site, working name "Solis Growth". Plain HTML, CSS and a little JavaScript, no build step.
 
 ## Files
 - `index.html` – the whole site (styles and script are inline)
 
+## Languages
+English is the default text in the HTML. Each translatable element has a `data-uk` attribute with the Ukrainian text; the EN / УКР switcher swaps them. The choice is remembered in the browser, and Ukrainian browsers open the Ukrainian version first. To change a Ukrainian phrase, edit its `data-uk` value.
+
 ## Run locally
 Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
 
-## Before going live
+## Before going live for clients
 - Replace `hello@example.com` in the "Book a call" button with your Google Calendar booking link (Google Meet) or real e-mail.
 - Replace the working name "Solis Growth" in `index.html` (title, logo, footer).
 - Replace the sample numbers in the pipeline card with real figures, or remove the card.
 
-## Publish for free with GitHub Pages
-1. Push this repo to GitHub.
-2. In the repo go to Settings → Pages, choose "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. The site appears at `https://<your-username>.github.io/<repo-name>/`.
+## Publish
+GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.

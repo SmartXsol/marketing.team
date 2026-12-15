@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Solis Growth – marketing, automation and CRM for B2B and real estate</title>
-<meta name="claude:search" content="Marketing agency landing page, working name Solis Growth. Offers two packages: marketing only, or marketing plus process automation and CRM. Serves agro holdings, Dubai real estate brokers and developers, and European small businesses. Light warm-white and amber look with a sample pipeline dashboard, subtle scroll animations, one page, call booking button.">
+<meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in Dubai and businesses in Europe. English and Ukrainian.">
+<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency landing page, working name Solis Growth. Two packages: marketing only, or marketing plus automation and CRM. Separate sections for agro holdings in Ukraine, Dubai real estate and European small businesses. Light warm-white and amber look, language switcher, call booking button.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--bg:#FBF8F2;--surface:#FFFFFF;--ink:#14202E;--muted:#576577;--sun:#F2A33A;--sun-ink:#14202E;--line:#E8E0D2;--teal:#0B7F7A;--shadow:0 18px 50px rgba(20,32,46,.10);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1621;--surface:#162131;--ink:#EAF0F7;--muted:#9AA9BA;--sun-ink:#0E1621;--line:#27384D;--teal:#5EE1D0;--shadow:0 18px 50px rgba(0,0,0,.45);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0E1621;--surface:#162131;--ink:#EAF0F7;--muted:#9AA9BA;--sun-ink:#0E1621;--line:#27384D;--teal:#5EE1D0;--shadow:0 18px 50px rgba(0,0,0,.45);color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -20,14 +20,22 @@ h3{font-size:1.25rem}
 p{margin:0 0 1em;max-width:62ch}
 .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
 section{padding:80px 0}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:22px}
+.nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.nav a:hover{color:var(--ink)}
+.hr{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-size:.85rem;background:transparent;color:var(--muted);border:0;padding:7px 12px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg);font-weight:700}
 .btn{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:700;padding:14px 26px;border-radius:999px;text-decoration:none;border:2px solid var(--sun);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,163,58,.35)}
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn.alt:hover{background:var(--ink);color:var(--bg);box-shadow:none}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.hero{position:relative;overflow:hidden;padding:56px 0 96px}
+.btn.sm{padding:8px 18px;font-size:.92rem}
+a:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.hero{position:relative;overflow:hidden;padding:48px 0 96px}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 30% 30%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 30% 30%,#000 15%,transparent 72%);opacity:.8}
 .sun{position:absolute;right:-110px;top:-70px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFE3A8,var(--sun) 62%);opacity:.55;filter:blur(2px);animation:float 9s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(18px)}}
@@ -41,7 +49,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--teal);outline-offset:
 .dash-top{color:var(--teal);margin-bottom:16px}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px;animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.3}}
-.drow{display:grid;grid-template-columns:104px 1fr 40px;gap:10px;align-items:center;margin-bottom:12px}
+.drow{display:grid;grid-template-columns:128px 1fr 40px;gap:10px;align-items:center;margin-bottom:12px}
 .drow b{text-align:right;font-weight:600}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--sun),#FFD27A);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
@@ -49,22 +57,25 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--teal);outline-offset:
 .js .dash.in .bar i{width:var(--w)}
 .dash-foot{color:var(--muted);margin-top:16px;font-size:.8rem}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-@media (max-width:760px){.hero .wrap,.grid2,.grid3{grid-template-columns:1fr}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}}
-.pkg{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow);transition:transform .3s ease,border-color .3s ease}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media (max-width:860px){.nav{display:none}}
+@media (max-width:760px){.hero .wrap,.grid2,.seg2{grid-template-columns:1fr}.seg2{gap:20px}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
+.pkg{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow);transition:transform .3s ease,border-color .3s ease;display:flex;flex-direction:column}
 .pkg:hover{transform:translateY(-4px);border-color:var(--sun)}
 .pkg.main{border-color:var(--sun)}
-.pkg ul{padding-left:1.1em;margin:0 0 1em}
+.pkg ul{padding-left:1.1em;margin:0 0 1.4em}
 .pkg li{margin-bottom:.4em}
 .pkg .for{color:var(--muted);font-size:.95rem}
-.seg{border-top:3px solid var(--sun);padding-top:16px}
-.seg p{color:var(--muted)}
+.pkg .btn{margin-top:auto;align-self:flex-start}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.chk li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:14px 18px}
 .steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 @media (max-width:760px){.steps{grid-template-columns:1fr}}
 .steps li{counter-increment:s}
 .steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--sun-ink);font-weight:700;margin-bottom:12px}
 .steps p{color:var(--muted);font-size:.97rem}
 .band{background:var(--surface);border-top:1px solid var(--line)}
+.band .chk li{background:var(--bg)}
 footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
@@ -75,7 +86,19 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 <div class="wrap">
   <header>
     <a class="logo" href="#top">Solis Growth</a>
-    <a class="btn alt" href="#book">Book a call</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#packages" data-uk="Пакети">Packages</a>
+      <a href="#agro" data-uk="Агро">Agro</a>
+      <a href="#dubai" data-uk="Дубай">Dubai</a>
+      <a href="#europe" data-uk="Європа">Europe</a>
+    </nav>
+    <div class="hr">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="uk" aria-pressed="false">УКР</button>
+      </div>
+      <a class="btn alt sm" href="#book" data-uk="Записатися">Book a call</a>
+    </div>
   </header>
 </div>
 
@@ -84,102 +107,145 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   <div class="sun" aria-hidden="true"></div>
   <div class="wrap">
     <div class="copy">
-      <h1>More customers.<br>Less manual work.</h1>
-      <p>We run marketing for agro holdings, real estate companies and growing businesses, and we can also set up the CRM and automation behind it, so every enquiry gets handled.</p>
+      <h1 data-uk="Більше клієнтів.<br>Менше ручної роботи.">More customers.<br>Less manual work.</h1>
+      <p data-uk="Ми ведемо маркетинг для агрохолдингів, компаній з нерухомості та бізнесу, що росте, а також налаштовуємо CRM і автоматизацію, щоб кожна заявка була опрацьована.">We run marketing for agro holdings, real estate companies and growing businesses, and we can also set up the CRM and automation behind it, so every enquiry gets handled.</p>
       <div class="cta-row">
-        <a class="btn" href="#book">Book a free 20-minute call</a>
-        <a class="btn alt" href="#packages">See the packages</a>
+        <a class="btn" href="#book" data-uk="Безкоштовний дзвінок на 20 хвилин">Book a free 20-minute call</a>
+        <a class="btn alt" href="#packages" data-uk="Переглянути пакети">See the packages</a>
       </div>
     </div>
     <div class="dash" role="img" aria-label="Sample sales pipeline dashboard">
-      <div class="dash-top"><span class="dot"></span>pipeline · live</div>
-      <div class="drow"><span>New leads</span><span class="bar"><i style="--w:100%"></i></span><b data-count="128">128</b></div>
-      <div class="drow"><span>Qualified</span><span class="bar"><i style="--w:52%"></i></span><b data-count="67">67</b></div>
-      <div class="drow"><span>Calls booked</span><span class="bar"><i style="--w:22%"></i></span><b data-count="28">28</b></div>
-      <div class="drow"><span>Deals won</span><span class="bar"><i style="--w:8%"></i></span><b data-count="10">10</b></div>
-      <div class="dash-foot">sample data</div>
+      <div class="dash-top"><span class="dot"></span><span data-uk="воронка · наживо">pipeline · live</span></div>
+      <div class="drow"><span data-uk="Нові ліди">New leads</span><span class="bar"><i style="--w:100%"></i></span><b data-count="128">128</b></div>
+      <div class="drow"><span data-uk="Кваліфіковані">Qualified</span><span class="bar"><i style="--w:52%"></i></span><b data-count="67">67</b></div>
+      <div class="drow"><span data-uk="Дзвінки">Calls booked</span><span class="bar"><i style="--w:22%"></i></span><b data-count="28">28</b></div>
+      <div class="drow"><span data-uk="Угоди">Deals won</span><span class="bar"><i style="--w:8%"></i></span><b data-count="10">10</b></div>
+      <div class="dash-foot" data-uk="тестові дані">sample data</div>
     </div>
   </div>
 </section>
 
 <section id="packages">
   <div class="wrap">
-    <h2 class="rv">Two ways to work with us</h2>
-    <p class="rv">Start with marketing, or fix the whole path from first click to signed deal.</p>
+    <h2 class="rv" data-uk="Два способи працювати з нами">Two ways to work with us</h2>
+    <p class="rv" data-uk="Почніть із маркетингу або налагодьте весь шлях від першого кліку до підписаної угоди.">Start with marketing, or fix the whole path from first click to signed deal.</p>
     <div class="grid2">
       <div class="pkg rv">
-        <h3>Marketing</h3>
-        <p class="for">For companies that need more qualified enquiries.</p>
+        <h3 data-uk="Маркетинг">Marketing</h3>
+        <p class="for" data-uk="Для компаній, яким потрібно більше якісних заявок.">For companies that need more qualified enquiries.</p>
         <ul>
-          <li>Positioning and messaging</li>
-          <li>Website and content</li>
-          <li>LinkedIn and social media</li>
-          <li>Paid ads on Meta, Google and LinkedIn</li>
-          <li>Monthly report with leads and cost per lead</li>
+          <li data-uk="Позиціонування та меседжі">Positioning and messaging</li>
+          <li data-uk="Сайт і контент">Website and content</li>
+          <li data-uk="LinkedIn і соціальні мережі">LinkedIn and social media</li>
+          <li data-uk="Платна реклама в Meta, Google і LinkedIn">Paid ads on Meta, Google and LinkedIn</li>
+          <li data-uk="Щомісячний звіт з лідами та вартістю ліда">Monthly report with leads and cost per lead</li>
         </ul>
+        <a class="btn alt" href="#book" data-uk="Обрати «Маркетинг»">Choose Marketing</a>
       </div>
       <div class="pkg main rv" style="--d:.12s">
-        <h3>Marketing + automation + CRM</h3>
-        <p class="for">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
+        <h3 data-uk="Маркетинг + автоматизація + CRM">Marketing + automation + CRM</h3>
+        <p class="for" data-uk="Для компаній, які втрачають заявки або ведуть продажі в таблицях і чатах.">For companies that lose enquiries or track sales in spreadsheets and chats.</p>
         <ul>
-          <li>Everything in Marketing</li>
-          <li>CRM set up around your sales process</li>
-          <li>Automatic lead capture, sorting and reminders</li>
-          <li>Automated quotes, follow-ups and reporting</li>
-          <li>Integrations with the tools you already use</li>
+          <li data-uk="Усе з пакета «Маркетинг»">Everything in Marketing</li>
+          <li data-uk="CRM, налаштована під ваш процес продажів">CRM set up around your sales process</li>
+          <li data-uk="Автоматичний збір і сортування лідів, нагадування">Automatic lead capture, sorting and reminders</li>
+          <li data-uk="Автоматизація комерційних пропозицій, follow-up і звітності">Automated quotes, follow-ups and reporting</li>
+          <li data-uk="Інтеграції з інструментами, якими ви вже користуєтеся">Integrations with the tools you already use</li>
         </ul>
+        <a class="btn" href="#book" data-uk="Обрати «Маркетинг + CRM»">Choose Marketing + CRM</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band" id="who">
-  <div class="wrap">
-    <h2 class="rv">Who we work with</h2>
-    <div class="grid3">
-      <div class="seg rv">
-        <h3>Agro holdings</h3>
-        <p>Reach buyers and partners abroad, present your products clearly, and organise B2B sales from first enquiry to contract.</p>
-      </div>
-      <div class="seg rv" style="--d:.1s">
-        <h3>Real estate in Dubai</h3>
-        <p>We run social media and ads for brokers, realtors and developers, so your listings reach buyers and viewings get booked.</p>
-      </div>
-      <div class="seg rv" style="--d:.2s">
-        <h3>Businesses in Europe</h3>
-        <p>A clear site, steady advertising and a simple lead process for small and mid-sized companies that want to grow.</p>
-      </div>
+<section class="band" id="agro">
+  <div class="wrap seg2">
+    <div class="rv">
+      <h2 data-uk="Агрохолдинги в Україні">Agro holdings in Ukraine</h2>
+      <p data-uk="Виходьте на покупців і партнерів за кордоном, чітко презентуйте продукцію та ведіть B2B-продажі від першої заявки до контракту.">Reach buyers and partners abroad, present your products clearly, and keep B2B sales organised from first enquiry to contract.</p>
+      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
     </div>
+    <ul class="chk rv" style="--d:.1s">
+      <li data-uk="Зрозумілий сайт англійською та українською для експортних покупців">A clear English and Ukrainian website for export buyers</li>
+      <li data-uk="Комунікація в LinkedIn з імпортерами, трейдерами та дистриб’юторами">LinkedIn outreach to importers, traders and distributors</li>
+      <li data-uk="CRM для тендерів, запитів цін і контрактів">CRM for tenders, price requests and contracts</li>
+    </ul>
+  </div>
+</section>
+
+<section id="dubai">
+  <div class="wrap seg2">
+    <div class="rv">
+      <h2 data-uk="Нерухомість у Дубаї">Real estate in Dubai</h2>
+      <p data-uk="Ми ведемо соціальні мережі та рекламу для брокерів, рієлторів і забудовників, щоб ваші об’єкти бачили покупці, а перегляди бронювалися.">We run social media and ads for brokers, realtors and developers, so your listings reach buyers and viewings get booked.</p>
+      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
+    </div>
+    <ul class="chk rv" style="--d:.1s">
+      <li data-uk="Контент-план і сценарії для Instagram та коротких відео">Content plan and scripts for Instagram and short video</li>
+      <li data-uk="Meta Ads і Google Ads для покупців та інвесторів">Meta Ads and Google Ads for buyers and investors</li>
+      <li data-uk="Обробка лідів і нагадування про перегляди в CRM">Lead handling and viewing reminders in a CRM</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="europe">
+  <div class="wrap seg2">
+    <div class="rv">
+      <h2 data-uk="Бізнес у Європі">Businesses in Europe</h2>
+      <p data-uk="Зрозумілий сайт, стабільна реклама та простий процес роботи з лідами для малого й середнього бізнесу, який хоче рости.">A clear site, steady advertising and a simple lead process for small and mid-sized companies that want to grow.</p>
+      <a class="btn alt" href="#book" data-uk="Обговорити ваш випадок">Discuss your case</a>
+    </div>
+    <ul class="chk rv" style="--d:.1s">
+      <li data-uk="Сайт і присутність у локальному пошуку">Website and local search presence</li>
+      <li data-uk="Реклама в Google і Meta з планом місячного бюджету">Google and Meta ads with a monthly budget plan</li>
+      <li data-uk="Проста автоматизація: форми, листи, follow-up">Simple automation: forms, e-mails, follow-ups</li>
+    </ul>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <h2 class="rv">How we work</h2>
+    <h2 class="rv" data-uk="Як ми працюємо">How we work</h2>
     <ol class="steps">
-      <li class="rv"><h3>Intro call</h3><p>We learn about your product, customers and goals.</p></li>
-      <li class="rv" style="--d:.1s"><h3>Plan</h3><p>You get a short written plan with channels, budget and expected results.</p></li>
-      <li class="rv" style="--d:.2s"><h3>Launch</h3><p>We build the content, ads and, if you choose it, the CRM and automations.</p></li>
-      <li class="rv" style="--d:.3s"><h3>Report and improve</h3><p>Every month you see leads, cost and what we change next.</p></li>
+      <li class="rv"><h3 data-uk="Вступний дзвінок">Intro call</h3><p data-uk="Ми з’ясовуємо, що ви продаєте, кому і яких цілей хочете досягти.">We learn about your product, customers and goals.</p></li>
+      <li class="rv" style="--d:.1s"><h3 data-uk="План">Plan</h3><p data-uk="Ви отримуєте короткий письмовий план із каналами, бюджетом і очікуваними результатами.">You get a short written plan with channels, budget and expected results.</p></li>
+      <li class="rv" style="--d:.2s"><h3 data-uk="Запуск">Launch</h3><p data-uk="Ми створюємо контент, рекламу та, якщо ви обрали цей пакет, CRM і автоматизації.">We build the content, ads and, if you choose it, the CRM and automations.</p></li>
+      <li class="rv" style="--d:.3s"><h3 data-uk="Звіт і покращення">Report and improve</h3><p data-uk="Щомісяця ви бачите ліди, витрати та що ми змінюємо далі.">Every month you see leads, cost and what we change next.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="band" id="book">
   <div class="wrap">
-    <h2 class="rv">Book a free call</h2>
-    <p class="rv">Tell us what you sell and where. We will show you what we would do first.</p>
+    <h2 class="rv" data-uk="Запишіться на безкоштовний дзвінок">Book a free call</h2>
+    <p class="rv" data-uk="Розкажіть, що ви продаєте і де. Ми покажемо, з чого б почали.">Tell us what you sell and where. We will show you what we would do first.</p>
     <!-- Replace the address below with your Google Calendar booking link (Google Meet) when it is ready -->
-    <a class="btn rv" href="mailto:hello@example.com?subject=Intro%20call">Book a call</a>
+    <a class="btn rv" href="mailto:hello@example.com?subject=Intro%20call" data-uk="Записатися на дзвінок">Book a call</a>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">Solis Growth · working name · Dubai, Ukraine, Europe</div>
+  <div class="wrap" data-uk="Solis Growth · робоча назва · Дубай, Україна, Європа">Solis Growth · working name · Dubai, Ukraine, Europe</div>
 </footer>
 
 <script>
+(function(){
+  var nodes=document.querySelectorAll('[data-uk]'),titleEn=document.title,
+  titleUk='Solis Growth – маркетинг, автоматизація та CRM для B2B і нерухомості';
+  nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
+  function setLang(l){
+    nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='uk'?'data-uk':'data-en')});
+    document.documentElement.lang=l;
+    document.title=l==='uk'?titleUk:titleEn;
+    document.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===l))});
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'))})});
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  var start=saved||((navigator.language||'').toLowerCase().indexOf('uk')===0?'uk':'en');
+  if(start==='uk')setLang('uk');
+})();
 (function(){
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var els=document.querySelectorAll('.rv'),dash=document.querySelector('.dash');
