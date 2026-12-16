@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Smart Solutions – marketing, automation and CRM for B2B and real estate</title>
 <meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in the UAE and businesses in Europe. English and Ukrainian.">
-<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency website for Smart Solutions. Top menu: About us, Packages, Concept, Contact. Packages are grouped by market with tabs: agro holdings in Ukraine, real estate in the UAE, businesses in Europe, each with a Marketing package and a Marketing plus automation and CRM package. The agro tab opens with a row of photos (fields, tractor, combine harvester, grain silos, logistics) and also shows a nine-stage season cycle graphic (planning to next-season preparation, with carryover stock). The Agro tab has an interactive sample CRM (overview, fields and costs, resources, warehouse, sales and margin calculator, automation rules); the UAE and Europe tabs have illustrative CRM screens and automation flows. The Europe tab also has four sample scenarios (café, clinic, shop, salon), labelled as examples, not real clients. Light warm-white and amber look, language switcher.">
+<meta name="claude:search" content="Bilingual (English and Ukrainian) marketing agency website for Smart Solutions. Top menu: About us, Packages, Concept, Contact. Packages are grouped by market with tabs: agro holdings in Ukraine, real estate in the UAE, businesses in Europe, each with a Marketing package and a Marketing plus automation and CRM package. The agro tab opens with a row of photos (fields, tractor, combine harvester, grain silos, logistics) that flip on click to show the matching CRM screen and also shows a nine-stage season cycle graphic (planning to next-season preparation, with carryover stock). The Agro tab has an interactive sample CRM (overview, fields and costs, resources, warehouse, sales and margin calculator, automation rules); the UAE and Europe tabs have illustrative CRM screens and automation flows. The Europe tab also has four sample scenarios (café, clinic, shop, salon), labelled as examples, not real clients. Light warm-white and amber look, language switcher.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--bg:#FBF8F2;--surface:#FFFFFF;--ink:#14202E;--muted:#576577;--sun:#F2A33A;--sun-ink:#14202E;--line:#E8E0D2;--teal:#0B7F7A;--shadow:0 18px 50px rgba(20,32,46,.10);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -177,10 +177,31 @@ p.cnote2{margin:0 0 6px;font-size:.82rem;color:var(--muted);max-width:none}
 .rule em{display:block;font-style:normal;font-size:.72rem;font-weight:700;color:var(--teal)}
 .rule>span{color:var(--sun);font-size:1.2rem}
 @media (max-width:760px){.crm{grid-template-columns:1fr}.side{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.side button{white-space:nowrap}.kpis{grid-template-columns:1fr 1fr}.calc{grid-template-columns:1fr}.rule{grid-template-columns:1fr}.rule>span{display:none}.brow{grid-template-columns:90px 1fr 64px}}
+.gal figure.flip{background:none;border:0;border-radius:0;overflow:visible;perspective:1100px}
+.fi{position:relative;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.flip.on .fi{transform:rotateY(180deg)}
+.ff,.fb{-webkit-backface-visibility:hidden;backface-visibility:hidden;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.ff{display:block;position:relative;width:100%;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:visibility 0s}
+.ff:hover img{filter:brightness(1.05)}
+.ff .cap{display:block;padding:8px 12px;font-size:.85rem;color:var(--muted)}
+.hint{position:absolute;top:10px;right:10px;background:var(--sun);color:var(--sun-ink);font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.fb{position:absolute;inset:0;transform:rotateY(180deg);padding:12px 14px;display:flex;flex-direction:column;gap:5px;font-size:.78rem;visibility:hidden;transition:visibility 0s .3s}
+.flip.on .fb{visibility:visible;transition:visibility 0s}
+.flip.on .ff{visibility:hidden;transition:visibility 0s .3s}
+.fh{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--teal);font-size:.74rem}
+.fb .mr{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:3px 0}
+.fb .mr.bb{display:grid;grid-template-columns:72px 1fr 64px}
+.fb .mr b{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;text-align:right}
+.fb .chip{font-size:.66rem;padding:0 6px}
+.fb .fc{margin:2px 0 0;color:var(--muted);font-size:.74rem;max-width:none;line-height:1.35}
+.fa{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.fa button{font:inherit;font-size:.76rem;background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);cursor:pointer}
+.fa a{font-size:.76rem;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:3px}
 .band{background:var(--surface);border-top:1px solid var(--line)}
 footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 @media (max-width:860px){.nav{order:3;width:100%;overflow-x:auto;gap:22px;padding-bottom:4px}}
 @media (max-width:760px){.hero .wrap,.grid2,.grid3,.steps,.phases,.demo,.exg{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal figure:nth-child(n){grid-column:auto}.gal figure:last-child{grid-column:1/-1}.phase:not(:last-child)::after{display:none}section{padding:56px 0}.sun{width:260px;height:260px;right:-100px}.drow{grid-template-columns:112px 1fr 36px}}
+@media (max-width:520px){.gal{grid-template-columns:1fr}.gal figure:nth-child(n){grid-column:auto}}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
@@ -254,7 +275,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 
     <div class="panel on" id="p-agro" role="tabpanel">
       <p class="pi" data-uk="Для агрохолдингів і виробників: ведіть сезон в одній системі та продавайте врожай покупцям в Україні й за кордоном.">For agro holdings and producers: run the season in one system and sell the harvest to buyers in Ukraine and abroad.</p>
-      <div class="gal"><figure><img src="images/field.jpg" width="1000" height="750" loading="lazy" alt="Aerial view of farmland fields"><figcaption data-uk="Поля">Fields</figcaption></figure><figure><img src="images/tractor.jpg" width="1000" height="667" loading="lazy" alt="Tractor with a seeder working in a field"><figcaption data-uk="Посів і догляд">Sowing and care</figcaption></figure><figure><img src="images/combine.jpg" width="1000" height="562" loading="lazy" alt="Combine harvester harvesting wheat"><figcaption data-uk="Збирання">Harvest</figcaption></figure><figure><img src="images/storage.jpg" width="1000" height="667" loading="lazy" alt="Grain silos beside a road at sunrise"><figcaption data-uk="Зберігання">Storage</figcaption></figure><figure><img src="images/logistics.jpg" width="1000" height="667" loading="lazy" alt="Aerial view of fields and a highway with trucks"><figcaption data-uk="Логістика">Logistics</figcaption></figure></div>
+      <div class="gal"><figure class="flip"><div class="fi"><button type="button" class="ff"><img src="images/field.jpg" width="1000" height="667" loading="lazy" alt="Aerial view of farmland fields"><span class="hint" data-uk="Дивитися CRM ↻">See the CRM ↻</span><span class="cap" data-uk="Поля">Fields</span></button><div class="fb"><div class="fh" data-uk="CRM · Поля й витрати">CRM · Fields & costs</div><div class="mr"><span data-uk="Поле 1 · Пшениця">Field 1 · Wheat</span><b>$69/t</b></div><div class="mr"><span data-uk="Поле 7 · Кукурудза">Field 7 · Corn</span><b>$86/t</b></div><div class="mr"><span data-uk="Поле 12 · Соняшник">Field 12 · Sunflower</span><b>$186/t <span class="chip warn" data-uk="вище плану">above plan</span></b></div><p class="fc" data-uk="Собівартість тонни по полях, рахується автоматично.">Cost per tonne by field, calculated automatically.</p><div class="fa"><button type="button" class="bk" data-uk="← Фото">← Photo</button><a href="#crmdemo" data-open="fc" data-uk="Відкрити в демо →">Open in the demo →</a></div></div></div></figure><figure class="flip"><div class="fi"><button type="button" class="ff"><img src="images/tractor.jpg" width="1000" height="667" loading="lazy" alt="Tractor with a seeder working in a field"><span class="hint" data-uk="Дивитися CRM ↻">See the CRM ↻</span><span class="cap" data-uk="Посів і догляд">Sowing and care</span></button><div class="fb"><div class="fh" data-uk="CRM · Ресурси">CRM · Resources</div><div class="mr bb"><span data-uk="Насіння">Seeds</span><span class="cmp"><i class="" style="--w:81%"></i></span><b>97%</b></div><div class="mr bb"><span data-uk="Добрива">Fertilisers</span><span class="cmp"><i class="hi" style="--w:90%"></i></span><b>108%</b></div><div class="mr bb"><span data-uk="Пальне">Fuel</span><span class="cmp"><i class="hi" style="--w:93%"></i></span><b>112% <span class="chip warn" data-uk="сигнал">alert</span></b></div><p class="fc" data-uk="Закупівлі та пальне до плану. Понад 10% надсилає сповіщення.">Purchases and fuel against the plan. Over 10% sends an alert.</p><div class="fa"><button type="button" class="bk" data-uk="← Фото">← Photo</button><a href="#crmdemo" data-open="rs" data-uk="Відкрити в демо →">Open in the demo →</a></div></div></div></figure><figure class="flip"><div class="fi"><button type="button" class="ff"><img src="images/combine.jpg" width="1000" height="667" loading="lazy" alt="Combine harvester harvesting wheat"><span class="hint" data-uk="Дивитися CRM ↻">See the CRM ↻</span><span class="cap" data-uk="Збирання">Harvest</span></button><div class="fb"><div class="fh" data-uk="CRM · Автоматизація">CRM · Automation</div><div class="mr"><span><span data-uk="Партію зважено на елеваторі">Load weighed at the elevator</span> →</span></div><div class="mr"><span data-uk="Оновлюється склад, перераховується собівартість тонни">Warehouse balance updates, cost per tonne is recalculated</span></div><div class="mr"><span data-uk="Зібрано">Harvested</span><b>9,710 t</b></div><p class="fc" data-uk="Дані про урожай потрапляють в облік без ручного перенесення.">Harvest data goes into the records without retyping.</p><div class="fa"><button type="button" class="bk" data-uk="← Фото">← Photo</button><a href="#crmdemo" data-open="au" data-uk="Відкрити в демо →">Open in the demo →</a></div></div></div></figure><figure class="flip"><div class="fi"><button type="button" class="ff"><img src="images/storage.jpg" width="1000" height="667" loading="lazy" alt="Grain silos beside a road at sunrise"><span class="hint" data-uk="Дивитися CRM ↻">See the CRM ↻</span><span class="cap" data-uk="Зберігання">Storage</span></button><div class="fb"><div class="fh" data-uk="CRM · Склад">CRM · Warehouse</div><div class="mr"><span data-uk="Пшениця">Wheat</span><b>1,240 t</b></div><div class="mr"><span data-uk="Кукурудза">Corn</span><b>3,100 t</b></div><div class="mr"><span data-uk="Ріпак">Rapeseed</span><b>180 t <span class="chip warn" data-uk="перехідні">carryover</span></b></div><p class="fc" data-uk="Залишок = зібрано − продано. Непродане йде в перехідні.">Stock = harvested − sold. Unsold goes to carryover.</p><div class="fa"><button type="button" class="bk" data-uk="← Фото">← Photo</button><a href="#crmdemo" data-open="wh" data-uk="Відкрити в демо →">Open in the demo →</a></div></div></div></figure><figure class="flip"><div class="fi"><button type="button" class="ff"><img src="images/logistics.jpg" width="1000" height="667" loading="lazy" alt="Aerial view of fields and a highway with trucks"><span class="hint" data-uk="Дивитися CRM ↻">See the CRM ↻</span><span class="cap" data-uk="Логістика">Logistics</span></button><div class="fb"><div class="fh" data-uk="CRM · Продажі й маржа">CRM · Sales & margin</div><div class="mr">500 t × $240/t<b></b></div><div class="mr"><span data-uk="Логістика">Logistics</span><b>$18/t</b></div><div class="mr"><span data-uk="Маржа">Margin</span><b>$26,000 (21.7%)</b></div><div class="mr"><span data-uk="Ціна беззбитковості">Break-even price</span><b>$188/t</b></div><p class="fc" data-uk="Маржа й ціна беззбитковості оновлюються разом із числами.">Margin and break-even price update as the numbers change.</p><div class="fa"><button type="button" class="bk" data-uk="← Фото">← Photo</button><a href="#crmdemo" data-open="sm" data-uk="Відкрити в демо →">Open in the demo →</a></div></div></div></figure></div>
 
       <div class="grid2">
         <div class="pkg">
@@ -282,7 +303,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
         </div>
       </div>
 
-      <div class="howit">
+      <div class="howit" id="crmdemo">
         <h3 data-uk="CRM у дії: що вона рахує й автоматизує">CRM in action: what it calculates and automates</h3>
         <p class="pi" data-uk="Інтерактивний приклад із тестовими даними. Перемикайте розділи та спробуйте калькулятор.">Interactive example with sample data. Click through the sections and try the calculator.</p>
         <div class="mock"><div class="mbar"><i></i><i></i><i></i><span data-uk="Smart Solutions CRM · Агро · тестові дані">Smart Solutions CRM · Agro · sample data</span></div>
@@ -464,6 +485,14 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     el('o-m').parentNode.classList.toggle('neg',m<0);
   }
   ids.forEach(function(i){el(i).addEventListener('input',calc)});
+})();
+(function(){
+  document.querySelectorAll('.flip').forEach(function(f){
+    f.querySelector('.ff').addEventListener('click',function(){f.classList.add('on')});
+    f.querySelector('.bk').addEventListener('click',function(){f.classList.remove('on')});
+    var o=f.querySelector('[data-open]');
+    if(o)o.addEventListener('click',function(){var b=document.querySelector('[data-s="'+o.getAttribute('data-open')+'"]');if(b)b.click()});
+  });
 })();
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]')),panels=document.querySelectorAll('.panel');

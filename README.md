@@ -34,3 +34,6 @@ The Europe tab has four sample scenarios (café, clinic, shop, salon) labelled "
 
 ## Agro sample CRM
 The Agro tab contains an interactive sample CRM with six sections and a working margin calculator (all numbers are sample data, not a real product screenshot).
+
+## Flip cards
+Each agro photo is a flip card: clicking it shows the matching sample CRM screen on the back, with a link that opens the same section in the CRM demo below.
