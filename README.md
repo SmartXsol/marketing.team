@@ -28,3 +28,6 @@ Each market tab has a "How it looks in practice" block: an illustrative CRM scre
 
 ## Photos
 The Agro tab has a row of five photos in `images/` (field, tractor, combine, storage, logistics), resized to 1000 px wide. To swap one, replace the file with the same name. Use only photos you own or have a licence for, and keep the licence/source of each photo on record. Note that some photos show manufacturer branding on machinery.
+
+## Sample scenarios
+The Europe tab has four sample scenarios (café, clinic, shop, salon) labelled "Sample scenario". They are not real client case studies; replace them with real cases (with the client's permission) once they exist.
