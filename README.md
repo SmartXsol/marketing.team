@@ -25,3 +25,6 @@ Top menu: About us, Packages, Concept, Contact. Packages are grouped by market i
 The Agro tab also contains a nine-stage season cycle graphic (planning, purchasing, soil, sowing, growing, yield monitoring, harvest, storage and sales, next-season preparation) plus carryover stock. Stage texts are `data-uk` / English pairs inside `.cycle`.
 
 Each market tab has a "How it looks in practice" block: an illustrative CRM screen and an automation flow with sample data (not real client screenshots). Replace them with real screenshots once projects exist.
+
+## Photos
+The Agro tab has a row of four illustrations (fields, tractor, combine, storage). To use real photos: add them to an `images/` folder in the repo and replace each `<svg>` in the `.gal` block of `index.html` with `<img src="images/your-photo.jpg" alt="">`. Use only photos you own or have a licence for.
