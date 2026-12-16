@@ -31,3 +31,6 @@ The Agro tab has a row of five photos in `images/` (field, tractor, combine, sto
 
 ## Sample scenarios
 The Europe tab has four sample scenarios (café, clinic, shop, salon) labelled "Sample scenario". They are not real client case studies; replace them with real cases (with the client's permission) once they exist.
+
+## Agro sample CRM
+The Agro tab contains an interactive sample CRM with six sections and a working margin calculator (all numbers are sample data, not a real product screenshot).
