@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Smart Solutions – marketing, automation and CRM for B2B and real estate</title>
-<meta name="description" content="Marketing, automation and CRM for agro holdings in Ukraine, real estate in the UAE and businesses in Europe. English and Ukrainian.">
-<meta name="claude:search" content="Bilingual English and Ukrainian one-page website for the Smart Solutions marketing agency, with market tabs for agro holdings in Ukraine, real estate in the UAE and business in Europe, each with two packages. The agro tab has flip photos and a sample CRM demo; the UAE tab opens on a drawn Dubai skyline with three client segments. Single services, a Google Meet call booking block and a light warm amber look.">
+<title>Smart Solutions – marketing, websites, CRM and automation for B2B and real estate</title>
+<meta name="description" content="Smart Solutions builds growth systems: marketing, websites, CRM, automation and integrations for agro holdings in Ukraine, real estate in the UAE and businesses in Europe.">
+<meta name="claude:search" content="Bilingual English and Ukrainian one-page website for Smart Solutions, a company that builds growth systems: marketing, websites, CRM, automation and integrations. Market tabs for agro holdings in Ukraine, real estate in the UAE and business in Europe, each with two packages and photo-led sections; the agro tab has flip photos and a sample CRM demo. Single services, a Google Meet booking block and a warm sunny look.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--bg:#FBF8F2;--surface:#FFFFFF;--ink:#14202E;--muted:#576577;--sun:#F2A33A;--sun-ink:#14202E;--line:#E8E0D2;--teal:#0B7F7A;--shadow:0 18px 50px rgba(20,32,46,.10);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -205,12 +205,6 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
-.skyband{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#FFF1DA 0%,var(--bg) 100%);border:1px solid var(--line);padding:30px 30px 120px;margin-bottom:28px}
-.skyband p{position:relative;z-index:1;font-size:1.08rem;color:var(--ink);max-width:58ch;margin:0}
-.skyband .sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:140px;color:#E9D7B8;pointer-events:none}
-.skyband .sky .near{color:#DFC59B}
-.skyband .sunlet{position:absolute;right:8%;top:26px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFE3A8,var(--sun) 65%);opacity:.6;animation:float 9s ease-in-out infinite}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .skyband{background:linear-gradient(180deg,#1E2A3B 0%,var(--bg) 100%)}:root:not([data-theme="light"]) .skyband .sky{color:#2A3A50}:root:not([data-theme="light"]) .skyband .sky .near{color:#33465F}}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 34px}
 .seg .ex h4{font-size:1.15rem}
 .svc{margin-top:64px}
@@ -232,8 +226,29 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 .calframe iframe{display:block;width:100%;height:620px;border:0}
 .calframe .ph{padding:22px;color:var(--muted);font-size:.95rem}
 @media (max-width:860px){.svg4{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.seg,.bookbox{grid-template-columns:1fr}.skyband{padding:24px 20px 110px}}
+@media (max-width:760px){.seg,.bookbox{grid-template-columns:1fr}}
 @media (max-width:520px){.svg4{grid-template-columns:1fr}}
+.pic{height:170px;margin:-20px -22px 6px;background:var(--line) var(--img) center/cover no-repeat;border-radius:15px 15px 0 0}
+.card .pic{margin:-20px -22px 14px;border-radius:11px 11px 0 0;height:150px}
+.card{overflow:hidden}
+.hero .photo{position:absolute;inset:0 0 0 38%;background:var(--img) center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);opacity:.5}
+.photoband{position:relative;border-radius:20px;overflow:hidden;min-height:300px;display:flex;align-items:flex-start;padding:30px;margin-bottom:28px;background:var(--line) var(--img) center/cover no-repeat}
+.photoband::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,248,242,.92) 0%,rgba(251,248,242,.55) 45%,rgba(251,248,242,0) 75%)}
+.photoband p{position:relative;font-size:1.1rem;color:#14202E;max-width:56ch;margin:0}
+.photoband.eu{align-items:stretch}
+.photoband.eu::before{background:linear-gradient(90deg,rgba(251,248,242,.94) 0%,rgba(251,248,242,.75) 45%,rgba(251,248,242,0) 80%)}
+.build{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.build .ph2{min-height:360px;border-radius:20px;background:var(--line) var(--img) center/cover no-repeat;box-shadow:var(--shadow)}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:12px;padding:14px 16px}
+.pillar h3{font-size:1.05rem;margin:0 0 4px}
+.pillar p{margin:0;color:var(--muted);font-size:.92rem}
+.concept-bg{position:relative;overflow:hidden}
+.concept-bg::before{content:"";position:absolute;inset:0;background:var(--img) center/cover no-repeat;opacity:.12}
+.concept-bg>.wrap{position:relative}
+.credit{display:block;margin-top:6px;font-size:.8rem}
+.credit a{color:inherit}
+@media (max-width:760px){.build,.pillars{grid-template-columns:1fr}.build .ph2{min-height:220px}.hero .photo{inset:0;opacity:.18;-webkit-mask-image:none;mask-image:none}.photoband{min-height:260px;padding:22px}}
 </style>
 </head>
 <body>
@@ -242,6 +257,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     <a class="logo" href="#top">Smart Solutions</a>
     <nav class="nav" aria-label="Sections">
       <a href="#about" data-uk="Про нас">About us</a>
+      <a href="#build" data-uk="Що ми будуємо">What we build</a>
       <a href="#packages" data-uk="Пакети">Packages</a>
       <a href="#services" data-uk="Послуги">Services</a>
       <a href="#concept" data-uk="Концепція">Concept</a>
@@ -260,11 +276,12 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 
 <main id="top">
 <section class="hero">
+  <div class="photo" aria-hidden="true" style="--img:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=70&w=1600')"></div>
   <div class="sun" aria-hidden="true"></div>
   <div class="wrap">
     <div class="copy">
       <h1 data-uk="Більше клієнтів.<br>Менше ручної роботи.">More customers.<br>Less manual work.</h1>
-      <p data-uk="Ми ведемо маркетинг для агрохолдингів, компаній з нерухомості та бізнесу, що росте, а також налаштовуємо CRM і автоматизацію, щоб кожна заявка була опрацьована.">We run marketing for agro holdings, real estate companies and growing businesses, and we can also set up the CRM and automation behind it, so every enquiry gets handled.</p>
+      <p data-uk="Smart Solutions – компанія, що будує системи зростання: ми ведемо маркетинг і створюємо все, що за ним стоїть, – сайти, CRM, автоматизацію та інтеграції. Для агрохолдингів, нерухомості та бізнесу, що росте.">Smart Solutions builds growth systems: we run your marketing and develop everything behind it, from websites and CRM to automation and integrations. For agro holdings, real estate and growing businesses.</p>
       <div class="cta-row">
         <a class="btn" href="#book" data-uk="Безкоштовний дзвінок на 20 хвилин">Book a free 20-minute call</a>
         <a class="btn alt" href="#packages" data-uk="Переглянути пакети">See the packages</a>
@@ -284,12 +301,28 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 <section class="band" id="about">
   <div class="wrap">
     <h2 class="rv" data-uk="Про нас">About us</h2>
-    <p class="rv" data-uk="Smart Solutions – маркетингова агенція для B2B і компаній з нерухомості в Україні, ОАЕ та Європі. Ми поєднуємо маркетинг із системами, що стоять за ним, – CRM і автоматизацією, – щоб ліди, які ми приводимо, справді опрацьовувалися.">Smart Solutions is a marketing agency for B2B and real estate companies in Ukraine, the UAE and Europe. We combine marketing with the systems behind it, a CRM and automation, so the leads we bring are actually handled.</p>
+    <p class="rv" data-uk="Smart Solutions – компанія з розробки для B2B і нерухомості в Україні, ОАЕ та Європі. Ми будуємо дві речі: маркетинг, який приводить заявки, і системи, які їх опрацьовують, – від сайту й CRM до автоматизації та зв’язку з вашим обліком або ERP.">Smart Solutions is a development company for B2B and real estate businesses in Ukraine, the UAE and Europe. We build two things: marketing that brings in enquiries, and the systems that handle them, from the website and CRM to automation and links to your accounting or ERP.</p>
     <div class="grid3">
-      <a class="card rv" href="#packages" data-tab="agro"><small data-uk="Україна">Ukraine</small><h3 data-uk="Агрохолдинги">Agro holdings</h3><p data-uk="Маркетинг для продажу врожаю та єдина система для всього сезону.">Marketing to sell the harvest and one system for the whole season.</p></a>
-      <a class="card rv" href="#packages" data-tab="uae" style="--d:.1s"><small data-uk="ОАЕ">UAE</small><h3 data-uk="Нерухомість">Real estate</h3><p data-uk="Соцмережі, реклама та обробка лідів для брокерів і забудовників.">Social media, ads and lead handling for brokers and developers.</p></a>
-      <a class="card rv" href="#packages" data-tab="eu" style="--d:.2s"><small data-uk="Європа">Europe</small><h3 data-uk="Бізнес">Business</h3><p data-uk="Просування та простий процес роботи з лідами для компаній, що ростуть.">Promotion and a simple lead process for growing companies.</p></a>
+      <a class="card rv" href="#packages" data-tab="agro"><div class="pic" role="img" aria-label="Farmland fields" style="--img:url('images/field.jpg')"></div><small data-uk="Україна">Ukraine</small><h3 data-uk="Агрохолдинги">Agro holdings</h3><p data-uk="Маркетинг для продажу врожаю та єдина система для всього сезону.">Marketing to sell the harvest and one system for the whole season.</p></a>
+      <a class="card rv" href="#packages" data-tab="uae" style="--d:.1s"><div class="pic" role="img" aria-label="Dubai Marina towers by the water" style="--img:url('https://images.unsplash.com/photo-1610809760161-efa84d5e3722?auto=format&fit=crop&q=70&w=700&h=320')"></div><small data-uk="ОАЕ">UAE</small><h3 data-uk="Нерухомість">Real estate</h3><p data-uk="Соцмережі, реклама та обробка лідів для брокерів і забудовників.">Social media, ads and lead handling for brokers and developers.</p></a>
+      <a class="card rv" href="#packages" data-tab="eu" style="--d:.2s"><div class="pic" role="img" aria-label="A busy shopping street in Vienna" style="--img:url('https://images.unsplash.com/photo-1772990917198-1bcf50308f94?auto=format&fit=crop&q=70&w=700&h=320')"></div><small data-uk="Європа">Europe</small><h3 data-uk="Бізнес">Business</h3><p data-uk="Просування та простий процес роботи з лідами для компаній, що ростуть.">Promotion and a simple lead process for growing companies.</p></a>
     </div>
+  </div>
+</section>
+
+<section id="build">
+  <div class="wrap build">
+    <div>
+      <h2 class="rv" data-uk="Що ми будуємо">What we build</h2>
+      <p class="rv" data-uk="Не лише рекламу. Ми проєктуємо й запускаємо всю систему продажів – і підтримуємо її після запуску.">Not just ads. We design and launch the whole sales system, and keep it running after launch.</p>
+      <div class="pillars">
+        <div class="pillar rv"><h3 data-uk="Маркетинг">Marketing</h3><p data-uk="Контент, сценарії відео, Meta Ads і Google Ads.">Content, video scripts, Meta Ads and Google Ads.</p></div>
+        <div class="pillar rv" style="--d:.08s"><h3 data-uk="Сайти й лендінги">Websites and landing pages</h3><p data-uk="Швидкі сайти, каталоги та сторінки проєктів, що збирають заявки.">Fast sites, catalogues and project pages that collect enquiries.</p></div>
+        <div class="pillar rv" style="--d:.16s"><h3 data-uk="CRM">CRM</h3><p data-uk="Усі заявки, угоди й клієнти в одній системі, налаштованій під ваш процес.">Every enquiry, deal and client in one system set up around your process.</p></div>
+        <div class="pillar rv" style="--d:.24s"><h3 data-uk="Автоматизація та інтеграції">Automation and integrations</h3><p data-uk="Нагадування, звіти й обмін даними з обліком, ERP і месенджерами без ручної роботи.">Reminders, reports and data flowing to accounting, ERP and messengers with no manual work.</p></div>
+      </div>
+    </div>
+    <div class="ph2 rv" role="img" aria-label="A team working at computers in a bright office" style="--img:url('https://images.unsplash.com/photo-1637855193741-56c0c01b1537?auto=format&fit=crop&q=70&w=1000&h=800')"></div>
   </div>
 </section>
 
@@ -370,18 +403,13 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     </div>
 
     <div class="panel" id="p-uae" role="tabpanel">
-      <div class="skyband rv">
-        <span class="sunlet" aria-hidden="true"></span>
+      <div class="photoband rv" role="img" aria-label="Dubai skyline with the Burj Khalifa at sunset" style="--img:url('https://images.unsplash.com/photo-1782078292081-8fb6de1c54df?auto=format&fit=crop&q=70&w=1600&h=700&crop=bottom')">
         <p data-uk="Для брокерів, рієлторів і забудовників, які продають нерухомість в ОАЕ. Ми ведемо ваші соцмережі й рекламу та доводимо кожну заявку до перегляду.">For brokers, realtors and developers selling property in the UAE. We run your social media and ads, and make sure every enquiry gets to a viewing.</p>
-        <svg class="sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-          <path fill="currentColor" d="M0 140V104h40v-18h26v18h30V70h22v34h34V92h28V58h18v46h30V80h24v24h28V62h20V40h12v22h20v42h34V86h26v18h30V74h22V50h14v24h22v30h40V96h26V66h18v38h30V84h26v20h34V58h16V30h10v28h16v46h30V90h28v14h26V72h24v32h34V88h22v16h30V64h20v40h28V92h26v12h34V78h22v26h30V96h28V70h18v34h40v36z"/>
-          <path class="near" fill="currentColor" d="M0 140v-18h60v-12h36v12h48v-26h30v26h44V98h26v24h52v-14h34v14h40V86h22v-18h8v-22h6v-28h4V6h2v12h4v28h6v22h8v18h22v36h46v-20h32v20h48v-34h28v34h40v-12h36v12h52v-28h30v28h44v-16h34v16h60v18z"/>
-        </svg>
       </div>
       <div class="seg">
-        <div class="ex rv"><span class="tag" data-uk="Брокери й агенції">Brokers and agencies</span><h4 data-uk="Більше заявок від покупців та інвесторів">More enquiries from buyers and investors</h4><ul><li data-uk="Instagram, TikTok і YouTube Shorts від імені агенції та агентів">Instagram, TikTok and YouTube Shorts for the agency and its agents</li><li data-uk="Реклама під кожен об’єкт або район">Ads for each listing or area</li><li data-uk="Ліди розподіляються між агентами автоматично">Leads shared out among agents automatically</li></ul></div>
-        <div class="ex rv" style="--d:.1s"><span class="tag" data-uk="Забудовники">Developers</span><h4 data-uk="Запуски off-plan проєктів">Off-plan project launches</h4><ul><li data-uk="Кампанія до старту продажів: тизери, лендінг, список зацікавлених">Pre-launch campaign: teasers, a landing page, a waiting list</li><li data-uk="Контент про хід будівництва та планування">Content on construction progress and floor plans</li><li data-uk="Окремі воронки для брокерів-партнерів і прямих покупців">Separate funnels for partner brokers and direct buyers</li></ul></div>
-        <div class="ex rv" style="--d:.2s"><span class="tag" data-uk="Незалежні агенти">Independent agents</span><h4 data-uk="Особистий бренд, що приводить клієнтів">A personal brand that brings clients</h4><ul><li data-uk="Сценарії та план коротких відео щотижня">Short-video scripts and a weekly plan</li><li data-uk="Профіль, який виглядає як експерт ринку">A profile that looks like a market expert</li><li data-uk="Проста CRM, щоб жоден лід не загубився">A simple CRM so no lead slips away</li></ul></div>
+        <div class="ex rv"><div class="pic" role="img" aria-label="A bright bedroom in a modern apartment" style="--img:url('https://images.unsplash.com/photo-1613553474179-e1eda3ea5734?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Брокери й агенції">Brokers and agencies</span><h4 data-uk="Більше заявок від покупців та інвесторів">More enquiries from buyers and investors</h4><ul><li data-uk="Instagram, TikTok і YouTube Shorts від імені агенції та агентів">Instagram, TikTok and YouTube Shorts for the agency and its agents</li><li data-uk="Реклама під кожен об’єкт або район">Ads for each listing or area</li><li data-uk="Ліди розподіляються між агентами автоматично">Leads shared out among agents automatically</li></ul></div>
+        <div class="ex rv" style="--d:.1s"><div class="pic" role="img" aria-label="A construction crane and a new building at sunset" style="--img:url('https://images.unsplash.com/photo-1747492035073-0ba1dbaebb7d?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Забудовники">Developers</span><h4 data-uk="Запуски off-plan проєктів">Off-plan project launches</h4><ul><li data-uk="Кампанія до старту продажів: тизери, лендінг, список зацікавлених">Pre-launch campaign: teasers, a landing page, a waiting list</li><li data-uk="Контент про хід будівництва та планування">Content on construction progress and floor plans</li><li data-uk="Окремі воронки для брокерів-партнерів і прямих покупців">Separate funnels for partner brokers and direct buyers</li></ul></div>
+        <div class="ex rv" style="--d:.2s"><div class="pic" role="img" aria-label="A modern white villa with a pool" style="--img:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Незалежні агенти">Independent agents</span><h4 data-uk="Особистий бренд, що приводить клієнтів">A personal brand that brings clients</h4><ul><li data-uk="Сценарії та план коротких відео щотижня">Short-video scripts and a weekly plan</li><li data-uk="Профіль, який виглядає як експерт ринку">A profile that looks like a market expert</li><li data-uk="Проста CRM, щоб жоден лід не загубився">A simple CRM so no lead slips away</li></ul></div>
       </div>
       <div class="grid2">
         <div class="pkg">
@@ -416,7 +444,9 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     </div>
 
     <div class="panel" id="p-eu" role="tabpanel">
-      <p class="pi" data-uk="Для малого й середнього бізнесу в Європі, який хоче стабільного зростання.">For small and mid-sized companies in Europe that want steady growth.</p>
+      <div class="photoband eu rv" role="img" aria-label="A busy shopping street in Vienna" style="--img:url('https://images.unsplash.com/photo-1772990917198-1bcf50308f94?auto=format&fit=crop&q=70&w=1600&h=700')">
+        <p data-uk="Для малого й середнього бізнесу в Європі, який хоче стабільного зростання: сайт, реклама, CRM і автоматизація, що працюють разом.">For small and mid-sized companies in Europe that want steady growth: a website, ads, a CRM and automation that work together.</p>
+      </div>
       <div class="grid2">
         <div class="pkg">
           <h3 data-uk="Маркетинг">Marketing</h3>
@@ -451,7 +481,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
       <div class="exs">
         <h3 data-uk="Приклади за типом бізнесу">Examples by business type</h3>
         <p class="pi" data-uk="Типові сценарії того, що ми зробили б. Це не кейси реальних клієнтів.">Typical scenarios of what we would do. These are not case studies of real clients.</p>
-        <div class="exg"><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Кафе">Café</h4><p data-uk="Гості знаходять вас випадково, столики бронюють у месенджерах, відгуки ніхто не збирає.">Guests find you by chance, table bookings arrive in messengers and nobody collects reviews.</p><ul><li data-uk="Профіль Google Business і локальний пошук">Google Business profile and local search</li><li data-uk="Контент для Instagram, реклама в Google і Meta на район навколо кафе">Instagram content, Google and Meta ads for the area around the café</li><li data-uk="Форма бронювання на сайті, що потрапляє в CRM">Booking form on the website that lands in the CRM</li><li data-uk="Автоматичне нагадування гостю та прохання залишити відгук після візиту">Automatic reminder and a review request after the visit</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Клініка">Clinic</h4><p data-uk="Пацієнти телефонують лише в робочий час, пропущені дзвінки втрачаються, повторні візити ніхто не відстежує.">Patients call during working hours only, missed calls are lost and repeat visits are not tracked.</p><ul><li data-uk="Сайт з онлайн-запитом на прийом">Website with an online appointment request</li><li data-uk="Реклама окремих послуг у районі клініки">Ads for specific services in the clinic’s area</li><li data-uk="Звернення та пропущені дзвінки збираються в одній CRM">Requests and missed calls collected in one CRM</li><li data-uk="Нагадування про прийом і повідомлення після візиту, форми з урахуванням GDPR">Appointment reminders and follow-up messages, forms prepared with GDPR in mind</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Магазин">Shop</h4><p data-uk="Покупці бачать магазин лише проходячи повз, а запити й замовлення приходять із кількох каналів.">Customers see the shop only when they pass by, and enquiries and orders come from several channels.</p><ul><li data-uk="Сторінки товарів і локальний пошук">Product pages and local search</li><li data-uk="Реклама в Google і Meta для хітів і новинок">Google and Meta ads for bestsellers and new arrivals</li><li data-uk="Замовлення й запити з сайту, Instagram і пошти в одній CRM">Orders and enquiries from the site, Instagram and e-mail in one CRM</li><li data-uk="Автоматичне підтвердження замовлення та листи після покупки">Automatic order confirmation and follow-up e-mails</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Салон">Salon</h4><p data-uk="Клієнти записуються телефоном і в чатах, трапляються неявки, а постійним клієнтам ніхто не нагадує повернутися.">Clients book by phone and chat, no-shows are common and regulars are not reminded to come back.</p><ul><li data-uk="Профіль Google Business із послугами та фото">Google Business profile with services and photos</li><li data-uk="Контент для Instagram і локальна реклама">Instagram content and local ads</li><li data-uk="Онлайн-запис, що потрапляє в CRM">Online booking request that lands in the CRM</li><li data-uk="Нагадування перед візитом і повідомлення, коли час повернутися">Reminder before the visit and a message when it is time to come back</li></ul></div></div>
+        <div class="exg"><div class="ex rv"><div class="pic" role="img" aria-label="A cosy café in warm sunlight" style="--img:url('https://images.unsplash.com/photo-1747994569247-f0fdd6fb4b5f?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Кафе">Café</h4><p data-uk="Гості знаходять вас випадково, столики бронюють у месенджерах, відгуки ніхто не збирає.">Guests find you by chance, table bookings arrive in messengers and nobody collects reviews.</p><ul><li data-uk="Профіль Google Business і локальний пошук">Google Business profile and local search</li><li data-uk="Контент для Instagram, реклама в Google і Meta на район навколо кафе">Instagram content, Google and Meta ads for the area around the café</li><li data-uk="Форма бронювання на сайті, що потрапляє в CRM">Booking form on the website that lands in the CRM</li><li data-uk="Автоматичне нагадування гостю та прохання залишити відгук після візиту">Automatic reminder and a review request after the visit</li></ul></div><div class="ex rv"><div class="pic" role="img" aria-label="A dental clinic room" style="--img:url('https://images.unsplash.com/photo-1704455306251-b4634215d98f?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Клініка">Clinic</h4><p data-uk="Пацієнти телефонують лише в робочий час, пропущені дзвінки втрачаються, повторні візити ніхто не відстежує.">Patients call during working hours only, missed calls are lost and repeat visits are not tracked.</p><ul><li data-uk="Сайт з онлайн-запитом на прийом">Website with an online appointment request</li><li data-uk="Реклама окремих послуг у районі клініки">Ads for specific services in the clinic’s area</li><li data-uk="Звернення та пропущені дзвінки збираються в одній CRM">Requests and missed calls collected in one CRM</li><li data-uk="Нагадування про прийом і повідомлення після візиту, форми з урахуванням GDPR">Appointment reminders and follow-up messages, forms prepared with GDPR in mind</li></ul></div><div class="ex rv"><div class="pic" role="img" aria-label="A clothing boutique with hanging racks" style="--img:url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Магазин">Shop</h4><p data-uk="Покупці бачать магазин лише проходячи повз, а запити й замовлення приходять із кількох каналів.">Customers see the shop only when they pass by, and enquiries and orders come from several channels.</p><ul><li data-uk="Сторінки товарів і локальний пошук">Product pages and local search</li><li data-uk="Реклама в Google і Meta для хітів і новинок">Google and Meta ads for bestsellers and new arrivals</li><li data-uk="Замовлення й запити з сайту, Instagram і пошти в одній CRM">Orders and enquiries from the site, Instagram and e-mail in one CRM</li><li data-uk="Автоматичне підтвердження замовлення та листи після покупки">Automatic order confirmation and follow-up e-mails</li></ul></div><div class="ex rv"><div class="pic" role="img" aria-label="A bright hair salon with styling chairs" style="--img:url('https://images.unsplash.com/photo-1781450090585-1a511b7066d9?auto=format&fit=crop&q=70&w=800&h=400')"></div><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Салон">Salon</h4><p data-uk="Клієнти записуються телефоном і в чатах, трапляються неявки, а постійним клієнтам ніхто не нагадує повернутися.">Clients book by phone and chat, no-shows are common and regulars are not reminded to come back.</p><ul><li data-uk="Профіль Google Business із послугами та фото">Google Business profile with services and photos</li><li data-uk="Контент для Instagram і локальна реклама">Instagram content and local ads</li><li data-uk="Онлайн-запис, що потрапляє в CRM">Online booking request that lands in the CRM</li><li data-uk="Нагадування перед візитом і повідомлення, коли час повернутися">Reminder before the visit and a message when it is time to come back</li></ul></div></div>
       </div>
     </div>
 
@@ -468,10 +498,10 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   </div>
 </section>
 
-<section class="band" id="concept">
+<section class="band concept-bg" id="concept" style="--img:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=70&w=1600')">
   <div class="wrap">
     <h2 class="rv" data-uk="Наша концепція">Our concept</h2>
-    <p class="rv" data-uk="Лід вартий чогось лише тоді, коли на нього відповідають. Тому ми працюємо з обох боків: приводимо заявки та, якщо ви обрали цей пакет, будуємо CRM і автоматизацію, що їх опрацьовують.">A lead is only worth something if someone answers it. So we work on both sides: we bring in the enquiries and, if you choose it, build the CRM and automation that handles them.</p>
+    <p class="rv" data-uk="Лід вартий чогось лише тоді, коли на нього відповідають. Тому ми будуємо обидві сторони: маркетинг, що приводить заявки, і систему, що їх опрацьовує, – CRM, автоматизацію та інтеграції.">A lead is only worth something if someone answers it. So we build both sides: the marketing that brings in enquiries and the system that handles them, with a CRM, automation and integrations.</p>
     <ol class="steps">
       <li class="rv"><h3 data-uk="Вступний дзвінок">Intro call</h3><p data-uk="Ми з’ясовуємо, що ви продаєте, кому і яких цілей хочете досягти.">We learn about your product, customers and goals.</p></li>
       <li class="rv" style="--d:.1s"><h3 data-uk="План">Plan</h3><p data-uk="Ви отримуєте короткий письмовий план із каналами, бюджетом і очікуваними результатами.">You get a short written plan with channels, budget and expected results.</p></li>
@@ -522,13 +552,13 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 </main>
 
 <footer>
-  <div class="wrap" data-uk="Smart Solutions · Україна, ОАЕ, Європа">Smart Solutions · Ukraine, UAE, Europe</div>
+  <div class="wrap"><span data-uk="Smart Solutions · Україна, ОАЕ, Європа">Smart Solutions · Ukraine, UAE, Europe</span><span class="credit" data-uk="Фото: Unsplash">Photos: Unsplash</span></div>
 </footer>
 
 <script>
 (function(){
   var nodes=document.querySelectorAll('[data-uk]'),titleEn=document.title,
-  titleUk='Smart Solutions – маркетинг, автоматизація та CRM для B2B і нерухомості';
+  titleUk='Smart Solutions – маркетинг, сайти, CRM та автоматизація для B2B і нерухомості';
   nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
   function setLang(l){
     nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='uk'?'data-uk':'data-en')});
