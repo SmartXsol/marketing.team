@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartxsol.github.io/marketing.team/sitemap.xml
