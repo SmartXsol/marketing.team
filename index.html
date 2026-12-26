@@ -205,6 +205,35 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+.skyband{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#FFF1DA 0%,var(--bg) 100%);border:1px solid var(--line);padding:30px 30px 120px;margin-bottom:28px}
+.skyband p{position:relative;z-index:1;font-size:1.08rem;color:var(--ink);max-width:58ch;margin:0}
+.skyband .sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:140px;color:#E9D7B8;pointer-events:none}
+.skyband .sky .near{color:#DFC59B}
+.skyband .sunlet{position:absolute;right:8%;top:26px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFE3A8,var(--sun) 65%);opacity:.6;animation:float 9s ease-in-out infinite}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .skyband{background:linear-gradient(180deg,#1E2A3B 0%,var(--bg) 100%)}:root:not([data-theme="light"]) .skyband .sky{color:#2A3A50}:root:not([data-theme="light"]) .skyband .sky .near{color:#33465F}}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 34px}
+.seg .ex h4{font-size:1.15rem}
+.svc{margin-top:64px}
+.svc h3{font-size:1.5rem}
+.svg4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.sv{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.sv:hover{transform:translateY(-4px);border-color:var(--sun);box-shadow:var(--shadow)}
+.sv .ic{width:40px;height:40px;border-radius:12px;background:rgba(242,163,58,.18);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.sv h4{font-family:Georgia,"Times New Roman",serif;font-size:1.1rem;margin:0}
+.sv p{color:var(--muted);font-size:.93rem;margin:0}
+.sv a{margin-top:auto;font-size:.9rem;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:3px}
+.bookbox{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin-top:10px}
+.bookbox ul{list-style:none;padding:0;margin:0 0 22px}
+.bookbox li{position:relative;padding-left:30px;margin-bottom:10px;color:var(--muted)}
+.bookbox li::before{content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:700}
+.bookbox .alt-mail{display:block;margin-top:14px;font-size:.92rem;color:var(--muted)}
+.bookbox .alt-mail a{color:var(--ink)}
+.calframe{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;min-height:120px}
+.calframe iframe{display:block;width:100%;height:620px;border:0}
+.calframe .ph{padding:22px;color:var(--muted);font-size:.95rem}
+@media (max-width:860px){.svg4{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.seg,.bookbox{grid-template-columns:1fr}.skyband{padding:24px 20px 110px}}
+@media (max-width:520px){.svg4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -214,8 +243,9 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     <nav class="nav" aria-label="Sections">
       <a href="#about" data-uk="Про нас">About us</a>
       <a href="#packages" data-uk="Пакети">Packages</a>
+      <a href="#services" data-uk="Послуги">Services</a>
       <a href="#concept" data-uk="Концепція">Concept</a>
-      <a href="#reviews" data-uk="Відгуки">Reviews</a>
+      <a href="#reviews" data-uk="Відгуки" hidden>Reviews</a>
       <a href="#book" data-uk="Контакти">Contact</a>
     </nav>
     <div class="hr">
@@ -340,7 +370,19 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
     </div>
 
     <div class="panel" id="p-uae" role="tabpanel">
-      <p class="pi" data-uk="Для брокерів, рієлторів і забудовників, які продають нерухомість в ОАЕ.">For brokers, realtors and developers selling property in the UAE.</p>
+      <div class="skyband rv">
+        <span class="sunlet" aria-hidden="true"></span>
+        <p data-uk="Для брокерів, рієлторів і забудовників, які продають нерухомість в ОАЕ. Ми ведемо ваші соцмережі й рекламу та доводимо кожну заявку до перегляду.">For brokers, realtors and developers selling property in the UAE. We run your social media and ads, and make sure every enquiry gets to a viewing.</p>
+        <svg class="sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M0 140V104h40v-18h26v18h30V70h22v34h34V92h28V58h18v46h30V80h24v24h28V62h20V40h12v22h20v42h34V86h26v18h30V74h22V50h14v24h22v30h40V96h26V66h18v38h30V84h26v20h34V58h16V30h10v28h16v46h30V90h28v14h26V72h24v32h34V88h22v16h30V64h20v40h28V92h26v12h34V78h22v26h30V96h28V70h18v34h40v36z"/>
+          <path class="near" fill="currentColor" d="M0 140v-18h60v-12h36v12h48v-26h30v26h44V98h26v24h52v-14h34v14h40V86h22v-18h8v-22h6v-28h4V6h2v12h4v28h6v22h8v18h22v36h46v-20h32v20h48v-34h28v34h40v-12h36v12h52v-28h30v28h44v-16h34v16h60v18z"/>
+        </svg>
+      </div>
+      <div class="seg">
+        <div class="ex rv"><span class="tag" data-uk="Брокери й агенції">Brokers and agencies</span><h4 data-uk="Більше заявок від покупців та інвесторів">More enquiries from buyers and investors</h4><ul><li data-uk="Instagram, TikTok і YouTube Shorts від імені агенції та агентів">Instagram, TikTok and YouTube Shorts for the agency and its agents</li><li data-uk="Реклама під кожен об’єкт або район">Ads for each listing or area</li><li data-uk="Ліди розподіляються між агентами автоматично">Leads shared out among agents automatically</li></ul></div>
+        <div class="ex rv" style="--d:.1s"><span class="tag" data-uk="Забудовники">Developers</span><h4 data-uk="Запуски off-plan проєктів">Off-plan project launches</h4><ul><li data-uk="Кампанія до старту продажів: тизери, лендінг, список зацікавлених">Pre-launch campaign: teasers, a landing page, a waiting list</li><li data-uk="Контент про хід будівництва та планування">Content on construction progress and floor plans</li><li data-uk="Окремі воронки для брокерів-партнерів і прямих покупців">Separate funnels for partner brokers and direct buyers</li></ul></div>
+        <div class="ex rv" style="--d:.2s"><span class="tag" data-uk="Незалежні агенти">Independent agents</span><h4 data-uk="Особистий бренд, що приводить клієнтів">A personal brand that brings clients</h4><ul><li data-uk="Сценарії та план коротких відео щотижня">Short-video scripts and a weekly plan</li><li data-uk="Профіль, який виглядає як експерт ринку">A profile that looks like a market expert</li><li data-uk="Проста CRM, щоб жоден лід не загубився">A simple CRM so no lead slips away</li></ul></div>
+      </div>
       <div class="grid2">
         <div class="pkg">
           <h3 data-uk="Маркетинг">Marketing</h3>
@@ -412,6 +454,17 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
         <div class="exg"><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Кафе">Café</h4><p data-uk="Гості знаходять вас випадково, столики бронюють у месенджерах, відгуки ніхто не збирає.">Guests find you by chance, table bookings arrive in messengers and nobody collects reviews.</p><ul><li data-uk="Профіль Google Business і локальний пошук">Google Business profile and local search</li><li data-uk="Контент для Instagram, реклама в Google і Meta на район навколо кафе">Instagram content, Google and Meta ads for the area around the café</li><li data-uk="Форма бронювання на сайті, що потрапляє в CRM">Booking form on the website that lands in the CRM</li><li data-uk="Автоматичне нагадування гостю та прохання залишити відгук після візиту">Automatic reminder and a review request after the visit</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Клініка">Clinic</h4><p data-uk="Пацієнти телефонують лише в робочий час, пропущені дзвінки втрачаються, повторні візити ніхто не відстежує.">Patients call during working hours only, missed calls are lost and repeat visits are not tracked.</p><ul><li data-uk="Сайт з онлайн-запитом на прийом">Website with an online appointment request</li><li data-uk="Реклама окремих послуг у районі клініки">Ads for specific services in the clinic’s area</li><li data-uk="Звернення та пропущені дзвінки збираються в одній CRM">Requests and missed calls collected in one CRM</li><li data-uk="Нагадування про прийом і повідомлення після візиту, форми з урахуванням GDPR">Appointment reminders and follow-up messages, forms prepared with GDPR in mind</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Магазин">Shop</h4><p data-uk="Покупці бачать магазин лише проходячи повз, а запити й замовлення приходять із кількох каналів.">Customers see the shop only when they pass by, and enquiries and orders come from several channels.</p><ul><li data-uk="Сторінки товарів і локальний пошук">Product pages and local search</li><li data-uk="Реклама в Google і Meta для хітів і новинок">Google and Meta ads for bestsellers and new arrivals</li><li data-uk="Замовлення й запити з сайту, Instagram і пошти в одній CRM">Orders and enquiries from the site, Instagram and e-mail in one CRM</li><li data-uk="Автоматичне підтвердження замовлення та листи після покупки">Automatic order confirmation and follow-up e-mails</li></ul></div><div class="ex rv"><span class="tag" data-uk="Приклад сценарію">Sample scenario</span><h4 data-uk="Салон">Salon</h4><p data-uk="Клієнти записуються телефоном і в чатах, трапляються неявки, а постійним клієнтам ніхто не нагадує повернутися.">Clients book by phone and chat, no-shows are common and regulars are not reminded to come back.</p><ul><li data-uk="Профіль Google Business із послугами та фото">Google Business profile with services and photos</li><li data-uk="Контент для Instagram і локальна реклама">Instagram content and local ads</li><li data-uk="Онлайн-запис, що потрапляє в CRM">Online booking request that lands in the CRM</li><li data-uk="Нагадування перед візитом і повідомлення, коли час повернутися">Reminder before the visit and a message when it is time to come back</li></ul></div></div>
       </div>
     </div>
+
+    <div class="svc" id="services">
+      <h3 class="rv" data-uk="Або оберіть окрему послугу">Or pick a single service</h3>
+      <p class="pi rv" data-uk="Кожну частину пакета «Маркетинг» можна замовити окремо, на будь-якому ринку.">Every part of the Marketing package can be ordered on its own, in any market.</p>
+      <div class="svg4">
+        <div class="sv rv"><span class="ic" aria-hidden="true">🗓</span><h4 data-uk="Контент-план">Content plan</h4><p data-uk="Теми, формати й графік публікацій на місяць під ваші цілі.">Topics, formats and a posting schedule for the month, built around your goals.</p><a href="#book" data-uk="Обговорити →">Talk about it →</a></div>
+        <div class="sv rv" style="--d:.08s"><span class="ic" aria-hidden="true">🎬</span><h4 data-uk="Сценарії відео">Video scripts</h4><p data-uk="Готові сценарії для Reels, Shorts і TikTok: що сказати, що показати, який заклик.">Ready scripts for Reels, Shorts and TikTok: what to say, what to show, the call to action.</p><a href="#book" data-uk="Обговорити →">Talk about it →</a></div>
+        <div class="sv rv" style="--d:.16s"><span class="ic" aria-hidden="true">📣</span><h4>Meta Ads</h4><p data-uk="Реклама в Facebook та Instagram: аудиторії, креативи, форми заявок, щотижнева оптимізація.">Facebook and Instagram ads: audiences, creatives, lead forms and weekly optimisation.</p><a href="#book" data-uk="Обговорити →">Talk about it →</a></div>
+        <div class="sv rv" style="--d:.24s"><span class="ic" aria-hidden="true">🔎</span><h4>Google Ads</h4><p data-uk="Пошукова реклама для людей, які вже шукають те, що ви продаєте.">Search ads that reach people who are already looking for what you sell.</p><a href="#book" data-uk="Обговорити →">Talk about it →</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -428,7 +481,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   </div>
 </section>
 
-<section id="reviews">
+<!-- Reviews are hidden until real client reviews exist: put them in, remove the "Sample" tags, then delete the hidden attribute here and on the menu link. -->
+<section id="reviews" hidden>
   <div class="wrap">
     <h2 class="rv" data-uk="Відгуки">Reviews</h2>
     <p class="rv" data-uk="Що кажуть клієнти про роботу з нами.">What clients say about working with us.</p>
@@ -445,8 +499,24 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   <div class="wrap">
     <h2 class="rv" data-uk="Запишіться на безкоштовний дзвінок">Book a free call</h2>
     <p class="rv" data-uk="Розкажіть, що ви продаєте і де. Ми покажемо, з чого б почали.">Tell us what you sell and where. We will show you what we would do first.</p>
-    <!-- Replace the address below with your Google Calendar booking link (Google Meet) when it is ready -->
-    <a class="btn rv" href="mailto:hello@example.com?subject=Intro%20call" data-uk="Записатися на дзвінок">Book a call</a>
+    <!--
+      BOOKING SETUP
+      1. data-booking: paste your Google Calendar appointment schedule link (Google Calendar → Create → Appointment schedule → turn on Google Meet → Share → copy the booking page link).
+         When it is set, the calendar shows right here and visitors book a Google Meet call in one step.
+      2. data-email: the address shown as the fallback.
+    -->
+    <div class="bookbox" id="booking" data-booking="" data-email="hello@example.com">
+      <div class="rv">
+        <ul>
+          <li data-uk="20 хвилин у Google Meet, безкоштовно">20 minutes on Google Meet, free</li>
+          <li data-uk="Оберіть зручний час, запрошення прийде на пошту">Pick a time that suits you, the invite comes by e-mail</li>
+          <li data-uk="Після дзвінка ви отримаєте короткий письмовий план">After the call you get a short written plan</li>
+        </ul>
+        <a class="btn" id="book-btn" href="mailto:hello@example.com?subject=Intro%20call" data-uk="Обрати час">Pick a time</a>
+        <span class="alt-mail"><span data-uk="Або напишіть нам:">Or write to us:</span> <a id="book-mail" href="mailto:hello@example.com">hello@example.com</a></span>
+      </div>
+      <div class="calframe rv" id="calframe" hidden></div>
+    </div>
   </div>
 </section>
 </main>
@@ -525,6 +595,18 @@ footer{padding:36px 0;color:var(--muted);font-size:.92rem}
   var io=new IntersectionObserver(function(list){list.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
   els.forEach(function(e){io.observe(e)});
   if(dash){setTimeout(function(){dash.classList.add('in');countUp()},500)}
+})();
+(function(){
+  var box=document.getElementById('booking');if(!box)return;
+  var url=(box.getAttribute('data-booking')||'').trim(),mail=(box.getAttribute('data-email')||'').trim();
+  var btn=document.getElementById('book-btn'),ml=document.getElementById('book-mail'),fr=document.getElementById('calframe');
+  if(mail){ml.href='mailto:'+mail;ml.textContent=mail;if(!url)btn.href='mailto:'+mail+'?subject=Intro%20call'}
+  if(!/^https:\/\/(calendar\.google\.com|calendar\.app\.google)\//.test(url))return;
+  btn.href=url;btn.target='_blank';btn.rel='noopener';
+  if(url.indexOf('/appointments/')<0)return;
+  var f=document.createElement('iframe');
+  f.src=url+(url.indexOf('?')<0?'?':'&')+'gv=true';f.title='Book a call';f.loading='lazy';
+  fr.appendChild(f);fr.hidden=false;
 })();
 </script>
 </body>

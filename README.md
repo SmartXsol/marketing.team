@@ -12,7 +12,7 @@ English is the default text in the HTML. Each translatable element has a `data-u
 Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
 
 ## Before going live for clients
-- Replace `hello@example.com` in the "Book a call" button with your Google Calendar booking link (Google Meet) or real e-mail.
+- Booking: in the `#booking` block of `index.html`, put your Google Calendar appointment schedule link in `data-booking` and your real address in `data-email`. With a full appointment link (`.../calendar/appointments/schedules/...`) the calendar shows right on the page; a short `calendar.app.google` link opens in a new tab. Until then the button falls back to e-mail.
 - Replace the agency name "Smart Solutions" in `index.html` (title, logo, footer).
 - Replace the sample numbers in the pipeline card with real figures, or remove the card.
 
@@ -20,7 +20,7 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` in this fol
 GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
 
 ## Structure
-Top menu: About us, Packages, Concept, Contact. Packages are grouped by market in tabs (Agro holdings – Ukraine, Real estate – UAE, Business – Europe); each tab shows the two packages (Marketing; Marketing + automation + CRM) written for that market.
+Top menu: About us, Packages, Services, Concept, Contact. Packages are grouped by market in tabs (Agro holdings – Ukraine, Real estate – UAE, Business – Europe); each tab shows the two packages (Marketing; Marketing + automation + CRM) written for that market.
 
 The Agro tab also contains a nine-stage season cycle graphic (planning, purchasing, soil, sowing, growing, yield monitoring, harvest, storage and sales, next-season preparation) plus carryover stock. Stage texts are `data-uk` / English pairs inside `.cycle`.
 
@@ -37,3 +37,12 @@ The Agro tab contains an interactive sample CRM with six sections and a working 
 
 ## Flip cards
 Each agro photo is a flip card: clicking it shows the matching sample CRM screen on the back, with a link that opens the same section in the CRM demo below.
+
+## Real estate (UAE) tab
+Opens with a light "sunny Dubai" band: an original skyline drawing in SVG behind the intro text (no photos needed). Under it, three segments: brokers and agencies, developers (off-plan launches), independent agents.
+
+## Single services
+Below the market tabs, "Or pick a single service" lists the four parts of the Marketing package sold on their own: content plan, video scripts, Meta Ads, Google Ads.
+
+## Reviews
+The reviews section and its menu link carry the `hidden` attribute, because the three reviews are sample text. Add real client reviews, remove the "Sample" tags, then delete both `hidden` attributes.
