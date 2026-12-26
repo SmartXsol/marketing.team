@@ -12,7 +12,7 @@ English is the default text in the HTML. Each translatable element has a `data-u
 Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
 
 ## Before going live for clients
-- Booking: in the `#booking` block of `index.html`, put your Google Calendar appointment schedule link in `data-booking` and your real address in `data-email`. With a full appointment link (`.../calendar/appointments/schedules/...`) the calendar shows right on the page; a short `calendar.app.google` link opens in a new tab. Until then the button falls back to e-mail.
+- Booking: in the `#booking` block of `index.html`, put your Google Calendar appointment schedule link in `data-booking` and the company address in `data-email` (now smartsolutions.admin.info@gmail.com). With a full appointment link (`.../calendar/appointments/schedules/...`) the calendar shows right on the page; a short `calendar.app.google` link opens in a new tab. Until then the button falls back to e-mail.
 - Replace the agency name "Smart Solutions" in `index.html` (title, logo, footer).
 - Replace the sample numbers in the pipeline card with real figures, or remove the card.
 
