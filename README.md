@@ -23,7 +23,7 @@ These sections are built and ready, but hidden on the live site because they nee
 When placeholders are hidden, the hero's "Explore our work" link points to Services.
 
 ## Booking
-In the `#booking` block of `index.html`: `data-booking` = your Google Calendar appointment schedule link (Google Calendar → Create → Appointment schedule → Google Meet on → Share → booking page link). A full `.../calendar/appointments/schedules/...` link shows the calendar on the page; a short `calendar.app.google` link opens in a new tab. Until then "Start a conversation" opens an e-mail to `data-email` (smartsolutions.admin.info@gmail.com).
+In the `#booking` block of `index.html`: `data-booking` = your Google Calendar appointment schedule link (Google Calendar → Create → Appointment schedule → Google Meet on → Share → booking page link). A full `.../calendar/appointments/schedules/...` link shows the calendar on the page; a short `calendar.app.google` link opens in a new tab. Now set to https://calendar.app.google/jFZhip8KimbHPhuC7 (opens in a new tab). Without a link, "Start a conversation" opens an e-mail to `data-email` (smartsolutions.admin.info@gmail.com).
 
 ## Social links
 Add them in the footer of `index.html` where the `SOCIAL LINKS` comment is.
