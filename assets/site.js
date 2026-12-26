@@ -6,18 +6,21 @@ var fine=W.matchMedia&&W.matchMedia('(pointer: fine) and (min-width: 981px)').ma
 function $(s,c){return (c||d).querySelector(s)}
 function $$(s,c){return [].slice.call((c||d).querySelectorAll(s))}
 
-/* language */
-var nodes=$$('[data-uk]'),titleEn=d.title,titleUk=root.getAttribute('data-title-uk')||titleEn;
+/* language: en (in the HTML), uk (data-uk), ru (data-ru) */
+var nodes=$$('[data-uk],[data-ru]'),titles={en:d.title,uk:root.getAttribute('data-title-uk')||d.title,ru:root.getAttribute('data-title-ru')||d.title};
 nodes.forEach(function(n){n.setAttribute('data-en',n.innerHTML)});
 function setLang(l){
-  nodes.forEach(function(n){n.innerHTML=n.getAttribute(l==='uk'?'data-uk':'data-en')});
-  root.lang=l;d.title=l==='uk'?titleUk:titleEn;
+  if(!titles[l])l='en';
+  nodes.forEach(function(n){var v=n.getAttribute('data-'+l);n.innerHTML=v===null?n.getAttribute('data-en'):v});
+  root.lang=l;d.title=titles[l];
   $$('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===l))});
   try{localStorage.setItem('lang',l)}catch(e){}
 }
 $$('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'))})});
-var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
-if((saved||((navigator.language||'').toLowerCase().indexOf('uk')===0?'uk':'en'))==='uk')setLang('uk');
+var q=(location.search.match(/[?&]lang=(en|uk|ru)\b/)||[])[1],saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+var nav=(navigator.language||'').toLowerCase().slice(0,2);
+var start=q||saved||(nav==='uk'||nav==='ru'?nav:'en');
+if(start!=='en')setLang(start);
 
 /* placeholders hidden: point "Explore our work" at services */
 var ex=$('#explore');
