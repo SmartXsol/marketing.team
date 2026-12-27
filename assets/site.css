@@ -296,3 +296,13 @@ html[data-placeholders=hide] [data-ph]{display:none!important}
 .dark .ph-frame{background:repeating-linear-gradient(-45deg,#181C22,#181C22 10px,#22272F 10px,#22272F 20px);color:var(--on-dark-muted)}
 [data-par]{overflow:hidden}
 [data-par] img{height:120%!important;margin-top:-10%}
+
+/* article and division links */
+.more.read{display:inline-block;margin-top:14px}
+.more i,.mk .more{font-style:normal}
+.more.read i{display:inline-block;transition:transform .35s var(--ease)}
+.post a:hover .read i{transform:translateX(6px)}
+.thumb,.mk-img{position:relative}
+.thumb::after,.mk-img::after{content:"→";position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:flex;align-items:center;justify-content:center;font-size:1.2rem;transition:transform .45s var(--ease)}
+.post a:hover .thumb::after,.mk a:hover .mk-img::after{transform:scale(1.15) rotate(-45deg)}
+.mk a:hover .more,.post a:hover h3{color:inherit}
