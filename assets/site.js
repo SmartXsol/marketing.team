@@ -19,10 +19,6 @@ $$('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setL
 var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
 if((saved||((navigator.language||'').toLowerCase().indexOf('uk')===0?'uk':'en'))==='uk')setLang('uk');
 
-/* placeholders hidden: point "Explore our work" at services */
-var ex=$('#explore');
-if(ex&&root.getAttribute('data-placeholders')==='hide')ex.setAttribute('href','#services');
-
 /* reveals + counters */
 function count(el){
   var end=+el.getAttribute('data-count');if(reduce){el.textContent=end;return}
