@@ -356,3 +356,5 @@ html[data-placeholders=hide] [data-ph]{display:none!important}
 html:not(.js) .sv-p{grid-template-rows:1fr;visibility:visible}
 @media (max-width:980px){.sv-m{display:block;width:100%;border-radius:16px;margin-bottom:18px}.sv-p>div{padding-left:0}.sv-row button{grid-template-columns:38px minmax(0,1fr) 44px;padding:18px 0}}
 .thumb,.mk-img,.art-img,.about-img,.hero-img{border-radius:18px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mcta{background:var(--acc);color:var(--acc-ink)}
