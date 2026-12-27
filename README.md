@@ -1,6 +1,6 @@
 # Smart Solutions – website
 
-Bilingual (English / Ukrainian) static site, no build step. Live on GitHub Pages from `main` (Settings → Pages → Deploy from a branch → `main` / root): https://smartxsol.github.io/marketing.team/
+Bilingual (English / Ukrainian) static site, no build step. Live on GitHub Pages from `main` (Settings → Pages → Deploy from a branch → `main` / root): https://smartsoldigital.pro/
 
 ## Files
 - `index.html` – home page (editorial layout from the Dec 2026 design brief)
