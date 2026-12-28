@@ -57,6 +57,7 @@ section{padding:clamp(80px,12vw,168px) 0}
 .hero{position:relative;padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,110px);overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:end}
 .hero h1{margin-bottom:.32em}
+html[lang=uk] .hero h1,html[lang=ru] .hero h1{font-size:clamp(2.3rem,5.8vw,5.2rem);overflow-wrap:break-word;hyphens:auto}
 .hero-sub{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--muted);max-width:52ch}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:34px}
 .hero-visual{position:relative;align-self:stretch;min-height:440px}
