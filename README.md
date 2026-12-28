@@ -1,6 +1,6 @@
 # Smart Solutions – website
 
-Bilingual (English / Ukrainian) static site, no build step. Live on GitHub Pages from `main` (Settings → Pages → Deploy from a branch → `main` / root): https://smartsoldigital.pro/
+Three-language (English / Ukrainian / Russian) static site, no build step. Live on GitHub Pages from `main` (Settings → Pages → Deploy from a branch → `main` / root): https://smartsoldigital.pro/
 
 ## Files
 - `index.html` – home page (editorial layout from the Dec 2026 design brief)
@@ -12,7 +12,7 @@ Bilingual (English / Ukrainian) static site, no build step. Live on GitHub Pages
 - `images/` – agro photos (own/licensed)
 
 ## Languages
-English is in the HTML; each translatable element carries its Ukrainian text in `data-uk`. The EN / УКР switch swaps them and remembers the choice; Ukrainian browsers open in Ukrainian.
+English is in the HTML; each translatable element carries its Ukrainian text in `data-uk` and its Russian text in `data-ru`. The EN / УКР / РУС switch swaps them and remembers the choice. A link with `?lang=uk` or `?lang=ru` opens that language directly (used by the hreflang tags); otherwise Ukrainian and Russian browsers open in their language.
 
 ## Placeholder sections (real content needed)
 These sections are built and ready, but hidden on the live site because they need real material: client logos and real result metrics (in the dark "At a glance" band), Selected work, the featured case study, Team and Experience facts in About, and testimonials. They carry `data-ph`.
